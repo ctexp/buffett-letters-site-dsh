@@ -382,7 +382,11 @@
 
     var hasZh = letter.segments.some(function (s) { return s.zh; });
     var hasEn = letter.segments.some(function (s) { return s.en; });
-    document.body.dataset.mode = hasEn && hasZh ? 'both' : (hasEn ? 'en' : 'zh');
+    // Default to the English text alone: the letter is English in origin, and
+    // readers who want the translation opt in. The choice is remembered.
+    var mode = resolveMode(hasEn, hasZh);
+    document.body.dataset.mode = mode;
+    syncModeButtons(mode);
 
     renderMeta(letter);
 
@@ -445,13 +449,10 @@
     bilingual.innerHTML = rows.join('\n');
     bilingual.scrollTop = 0;
 
-    var hasTable = letter.segments.some(function (s) { return s.kind === 'table'; });
     if (!hasZh) {
       showNotice('这封信目前只有英文原文，中文译文待导入。');
     } else if (!hasEn) {
       showNotice('这封信目前只有中文译文，英文原文待导入。');
-    } else if (hasTable) {
-      showNotice('提示：原信财务表格在两侧均保留英文原样，数字与科目名称未逐格翻译。');
     } else {
       showNotice('');
     }
@@ -612,6 +613,20 @@
           node.style.visibility = 'hidden';
         }
       });
+  }
+
+  function resolveMode(hasEn, hasZh) {
+    if (!hasEn) return 'zh';
+    if (!hasZh) return 'en';
+    var saved = localStorage.getItem('bl.mode');
+    if (saved === 'en' || saved === 'zh' || saved === 'both') return saved;
+    return 'en';
+  }
+
+  function syncModeButtons(mode) {
+    $$('.seg-btn').forEach(function (b) {
+      b.classList.toggle('seg-active', b.dataset.mode === mode);
+    });
   }
 
   function bindReaderControls() {
