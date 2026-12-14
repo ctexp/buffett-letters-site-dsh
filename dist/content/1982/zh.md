@@ -14,6 +14,8 @@
 
 # BERKSHIRE HATHAWAY INC.
 
+**致伯克希尔·哈撒韦公司全体股东：**
+
 今年的经营收益为 3,150 万美元，期初股本回报率仅约 9.8% (持有股权投资以原始成本计)，低于 1981 年的 15.2% 下滑，亦远低于 1978 年的近年高点 19.4%，这一下降主要是由于：
 
 (1) 保险承销成绩大幅恶化;
@@ -72,8 +74,6 @@
 
 下表列示伯克希尔报告收益的主要来源，伯克希尔拥有蓝筹印花 60% 的股权，而后者又拥有 Wesco 财务公司 80% 的股权。该表显示了各个经营实体的经营收益，以及伯克希尔持股所占份额。异常出售资产而产生的所有重大损益汇总于表最后"已实现出售证券利得"一栏，不包括在经营收益中，虽然本表列示的方式与一般公认会计原则不尽相同但最后的损益数字却是一致的。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 ||Earnings Before Income Taxes|Earnings Before Income Taxes|Earnings Before Income Taxes|Earnings Before Income Taxes|Net Earnings After Tax|Net Earnings After Tax
 ---|---:|---:|---:|---:|---:|---:
  ||Total|Total|Berkshire Share|Berkshire Share|Berkshire Share|Berkshire Share
@@ -108,8 +108,6 @@ Total Earnings - all entities|$ 77,753|$ 98,464|$ 49,617|$ 80,386|$ 46,374|$ 62,
 
 下表列示了伯克希尔仅将股息计入账面收益中的非控制公司的持股比例。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 No of Shares|Company|Cost<br>(000s omitted)|Market<br>(000s omitted)
 ---:|---|---:|---:
 460,650 (a)|Affiliated Publications, Inc.|$ 3,516|$ 16,929
@@ -143,8 +141,6 @@ No of Shares|Company|Cost<br>(000s omitted)|Market<br>(000s omitted)
 
 下表是去年年报中使用过的最新行业统计数据表。它传达的信息很明确：对那些胆小鬼来说，1983 年的承销结果将不敢直视。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Year|Yearly Change in Premium Written (%)|Yearly Change in Premium Earned (%)|Combined Ratio after Policy-holder Dividends
 ---|---:|---:|---:
 1972|10.2|10.9|96.2
@@ -158,6 +154,8 @@ Year|Yearly Change in Premium Written (%)|Yearly Change in Premium Earned (%)|Co
 1980|6.0|7.8|103.1
 1981 (Rev.)|3.9|4.1|106.0
 1982 (Est.)|5.1|4.6|109.5
+
+*来源：Best's Aggregates and Averages。*
 
 Best 的行业数据反映了几乎整个行业的状况。综合比率代表与保费收入相比的运营和承保损失总成本，低于 100 表示承保盈利，高于 100 表示亏损。
 
@@ -271,6 +269,8 @@ GEICO 保险持续以追求效率与客户服务的热诚为管理宗旨，而�
 在伯克希尔或是其它由我们作决策的公司，包括蓝筹印花及 Wesco，惟有当我们获得的企业价值跟我们所付出的一样多时，才考虑发行新股，我们绝不会将企业发展或企业规模与股东权益等同起来。
 
 # 其他杂项
+
+本年报的读者群体十分广泛，其中有些人或许能在我们的并购计划上帮到我们。
 
 由于会有许多不同的读者看到这份年报，其中可能会有人对我们的收购计划有所帮助，我们对具以下条件的公司有兴趣：
 

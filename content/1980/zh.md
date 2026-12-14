@@ -78,8 +78,6 @@
 
 下表显示了伯克希尔报告收益的来源。伯克希尔拥有蓝筹印花 60% 的股份，而蓝筹印花又拥有威斯科金融 80% 的股份。该表显示了各商业实体的总收益，以及伯克希尔所占的份额。归属于任何商业实体的所有重大资本利得和损失汇总在表底部的已实现证券收益项目中，不包括在经营收益中。我们对经营收益的计算也不包括出售互助储蓄分支机构的收益。在这方面，它不同于我们经审计的财务报表中的列报，该财务报表在计算"未实现投资收益前的收益"时包含了该项目。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 ||Earnings Before Income Taxes|Earnings Before Income Taxes|Earnings Before Income Taxes|Earnings Before Income Taxes|Net Earnings After Tax|Net Earnings After Tax
 ---|---:|---:|---:|---:|---:|---:
  ||Total|Total|Berkshire Share|Berkshire Share|Berkshire Share|Berkshire Share
@@ -112,8 +110,6 @@ Realized Securities Gain|13,711|10,648|12,954|9,614|9,907|6,829
 就像先前我们所提到的，那些不具控制权的股票投资其未分配的收益的重要性与前表帐列的报告收益同样重要，至于那些已分配的部分则列示在保险公司投资收益项下。
 
 下表展示了伯克希尔在非控制业务中的持股比例，这些非控制业务仅已分配收益(股息)包含在我们报表中。
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 No of Shares|Company|Cost<br>(000s omitted)|Market<br>(000s omitted)
 ---:|---|---:|---:

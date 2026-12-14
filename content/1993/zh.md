@@ -12,6 +12,8 @@
 最后更新时间: "2026-12-14"
 ---
 
+**伯克希尔·哈撒韦公司**
+
 致伯克希尔·哈撒韦公司所有股东：
 
 本公司1993年的账面价值增长了14.3%(标普10.1%)，自现任管理层接手的29年以来，每股账面价值由当初的19美元成长到目前的8854美元，年复合成长率约为23.3%。
@@ -64,8 +66,6 @@ Dexter还拥有77家的零售店，主要集中在东北地区，该公司同时
 
 下表显示伯克希尔报告收益的主要来源，在这张表中商誉的摊销数与购买法会计调整数会从个别被投资公司分离出来，单独加总列示，之所以这样做是为了让旗下各事业的收益状况，不因我们的投资而有所影响，过去我一再地强调我们认为这样的表达方式，较之GAAP要求以个别企业基础做调整，不管是对投资者或是管理者来说更有帮助，当然最后损益加总的数字仍然会与经会计师查核的数字一致。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 ||Pre-Tax Earnings<br>税前收益|Pre-Tax Earnings<br>税前收益|Berkshire's Share of Net Earnings (after taxes and minority interests)<br>税后收益(伯克希尔应占)|Berkshire's Share of Net Earnings (after taxes and minority interests)<br>税后收益(伯克希尔应占)
 ---|---:|---:|---:|---:
 (000s omitted)|1993|1992|1993|1992
@@ -110,8 +110,6 @@ Total Earnings - All Entities<br>所有实体-收益合计|$ 1,189,718|$ 550,617
 如果我们想要命中靶心，那么我们绝对需要有能以合理价格买到好公司或股票的市场，不过现在的市场情况并不理想，当然这种情况随时都有可能会改变，在此同时，我们也会尽量避免，因手上闲钱太多而去做蠢事的冲动，若方向不对，再怎么努力冲刺也是白费力气。
 
 各位可以从下表看出我们是如何计算透视收益的，不过我还是要提醒各位这些数字有点粗糙，(被投资公司所分配的股利收入已经包含在保险业务的净投资收益项下)。
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 Berkshire's Major Investees<br>伯克希尔主要投资公司|Berkshire's Approximate Ownership at Yearend<br>伯克希尔年末近似所有权|Berkshire's Approximate Ownership at Yearend<br>伯克希尔年末近似所有权|Berkshire's Share of Undistributed Operating Earnings<br>伯克希尔应占未分配收益|Berkshire's Share of Undistributed Operating Earnings<br>伯克希尔应占未分配收益
 ---|---|---|---|---
@@ -175,8 +173,6 @@ Total look-through earnings of Berkshire<br>伯克希尔透视收益合计|||$ 8
 
 下面我们将会列出评估伯克希尔保险业务价值的重要数字。首先，先计算浮存金总额(相对于我们的保费收入总额，我们的浮存金规模算是相当大的)，先将所有的损失准备金、损失费用调整准备金与未赚保费准备金加总求和，再减去应付佣金，预付并购成本，以及相关再保递延费用。浮存金的成本取决于所发生的承保损益，在那些有承保利润的年份，包括1993年，我们浮存金的成本甚至是负的。承保损益加上浮存金获取的收益，就是我们保险业务的收益。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Year<br>年度|Underwriting Loss (1) In Millions<br>承保损失|Average Float (2) In Millions<br>平均浮存金规模|Approximate Cost of Funds (Ratio of 1 to 2)<br>浮存金近似成本|Yearend Yield on Long-Term Govt. Bonds<br>长期政府债券收益率
 ---|---:|---:|---:|---:
 1967|profit|$ 17.3|less than zero|5.50%
@@ -232,8 +228,6 @@ Year<br>年度|Underwriting Loss (1) In Millions<br>承保损失|Average Float (
 # 股票投资
 
 下表是我们超过2.5亿美元以上的普通股投资，一部分的投资系属于伯克希尔子公司所持有。
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 Shares<br>股份数量|Company<br>公司名称|Cost 12/31/93 (000s omitted)<br>成本|Market 12/31/93 (000s omitted)<br>市值
 ---:|:---|---:|---:
@@ -408,3 +402,5 @@ Frank认识Harold与Peter有好几十年了，在买下布朗鞋业不久之后�
 沃伦·巴菲特
 
 董事会主席
+
+1994 年 3 月 1 日

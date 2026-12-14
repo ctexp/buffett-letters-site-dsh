@@ -10,8 +10,6 @@
 最后更新时间: "2002-02-28"
 ---
 
----
-
 Note: The following table appears in the printed Annual Report on the facing page of the Chairman's Letter and is referred to in that letter.
 
 # Berkshire's Corporate Performance vs. the S&P 500

@@ -10,8 +10,6 @@
 最后更新时间: "1977-03-21"
 ---
 
----
-
 To the Stockholders of Berkshire Hathaway Inc.:
 
 After two dismal years, operating results in 1976 improved significantly. Last year we said the degree of progress in insurance underwriting would determine whether our gain in earnings would be “moderate” or “major.” As it turned out, earnings exceeded even the high end of our expectations. In large part, this was due to the outstanding efforts of Phil Liesche’s managerial group at National Indemnity Company.

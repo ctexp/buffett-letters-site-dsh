@@ -10,8 +10,6 @@
 最后更新时间: "1970-04-03"
 ---
 
----
-
 April 3, 1970
 
 To the Stockholders of Berkshire Hathaway Inc.:

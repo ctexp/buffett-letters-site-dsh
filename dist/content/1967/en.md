@@ -10,8 +10,6 @@
 最后更新时间: "1968-03-08"
 ---
 
----
-
 March 8, 1968
 
 To the Stockholders of Berkshire Hathaway Inc.:

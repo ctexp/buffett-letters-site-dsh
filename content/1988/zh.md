@@ -12,6 +12,8 @@
 最后更新时间: "2026-12-14"
 ---
 
+**伯克希尔·哈撒韦公司**
+
 致伯克希尔·哈撒韦公司全体股东：
 
 本公司1988年的账面价值增加了5.69亿美元，或增长了20.0%(标普16.6%)，自从现任管理层接手的24年以来，每股帐面价值从19.46美元增长到现在的2,974.52美元，年复合增长率约为23.0%。
@@ -81,8 +83,6 @@
 下表的商誉摊销数与购买法会计调整数会从个别被投资公司分离出来，单独加总列示，之所以这样做是为了让旗下各业务的收益状况，不因我们的投资而有所影响。过去我一再地强调，较之GAAP我们认为这样的表达方式更有帮助，不管是对投资者或是管理层来说，当然最后损益加总的数字仍然会与经审计的GAAP数字一致。
 
 年报中还有企业个别部门的信息，有关Wesco公司的信息，我强烈建议大家可以看看查理·芒格所写的年报，里头包含我看过对储贷机构危机事件写得最贴切的一篇文章，另外也可以顺便看看精密钢铁厂，这家Wesco在1979年购买的子公司，其所处的产业竞争相当激烈，但经理人戴夫·希尔斯特罗姆(Dave Hillstrom)仍然努力创造出相当不错的绩效，虽然手头上缺乏资料来证明，但我相信他的表现绝对在同行中排第一。
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 ||Pre-Tax Earnings<br>税前收益|Pre-Tax Earnings<br>税前收益|Berkshire's Share of Net Earnings (after taxes and minority interests)<br>税后收益(伯克希尔应占)|Berkshire's Share of Net Earnings (after taxes and minority interests)<br>税后收益(伯克希尔应占)
 ---|---:|---:|---:|---:
@@ -188,8 +188,6 @@ Ralph的个人能力真是惊人，除了同时经营19项业务之外，他还�
 
 下表是有关保险业务的几项主要数据更新
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Year<br>年度|Yearly Change in Premiums Written (%)<br>保费收入增长率|Statutory Combined Ratio After Policyholder Dividends<br>综合比率|Yearly Change in Incurred Losses (%)<br>损失赔付增长率|Inflation Rate Measured by GNP Deflator (%)<br>通货膨胀率
 ---|---|---|---|---
 1981|3.8|106.0|6.5|9.6
@@ -237,15 +235,13 @@ Year<br>年度|Yearly Change in Premiums Written (%)<br>保费收入增长率|St
 
 下表是我们市值超过1亿美元以上的普通股投资(不包括套利交易，这部分我们后面再谈)，一部分投资属于伯克希尔关系企业所持有。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 No of Shares<br>股份数量|Company<br>公司名称|Cost<br>成本(000s omitted)|Market<br>市值(000s omitted)
 ---:|---|---:|---:
-3,000,000|Capital Cities/ABC, Inc.</be>大都会/美国广播公司|$ 517,500|$ 1,086,750
-14,172,500|The Coca-Cola Company</be>可口可乐|592,540|632,448
-2,400,000|Federal Home Loan Mortgage Corporation Preferred</be>联邦住房抵押贷款公司（简称“房地美”）\*|71,729|121,200
-6,850,000|GEICO Corporation</be>政府雇员保险公司（简称“盖可保险”）|45,713|849,400
-1,727,765|The Washington Post Company</be>华盛顿邮报|9,731|364,126
+3,000,000|Capital Cities/ABC, Inc.</b>大都会/美国广播公司|$ 517,500|$ 1,086,750
+14,172,500|The Coca-Cola Company</b>可口可乐|592,540|632,448
+2,400,000|Federal Home Loan Mortgage Corporation Preferred</b>联邦住房抵押贷款公司（简称“房地美”）\*|71,729|121,200
+6,850,000|GEICO Corporation</b>政府雇员保险公司（简称“盖可保险”）|45,713|849,400
+1,727,765|The Washington Post Company</b>华盛顿邮报|9,731|364,126
 
 *\* （翻译缺失……）*
 
@@ -456,3 +452,7 @@ Arcata公司就是我们比较偶然发现的套利交易之一[^7]，能说明�
 沃伦·巴菲特
 
 董事长
+
+1989 年 2 月 28 日
+
+1989.02.28

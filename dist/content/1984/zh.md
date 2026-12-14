@@ -30,8 +30,6 @@
 
 至于商誉的摊销不计入对应业务而单独列示，原因我在 1983 年年报附录中已详加说明了：
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 ||Earnings Before Income Taxes|Earnings Before Income Taxes|Earnings Before Income Taxes|Earnings Before Income Taxes|Net Earnings After Tax|Net Earnings After Tax
 ---|---:|---:|---:|---:|---:|---:
  ||Total|Total|Berkshire Share|Berkshire Share|Berkshire Share|Berkshire Share
@@ -95,8 +93,6 @@ _(2) 蓝筹印花因合并 1984 年与 1983 年不具有可比性_
 
 下表是我们在1984年底主要的投资部位(所有数字已扣除Wesco等公司的少数股权)：
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 No. of Shares|Company|Cost<br>(000s omitted)|Market<br>(000s omitted)
 ---:|---|---:|---:
 690,975|Affiliated Publications, Inc.|$ 3,516|$ 32,908
@@ -144,8 +140,6 @@ No. of Shares|Company|Cost<br>(000s omitted)|Market<br>(000s omitted)
 # 喜诗糖果
 
 下表是喜诗自从被蓝筹印花买下后，对其表现的回顾：
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 52-53 Week Year Ended About December 31|Sales Revenues|Operating Profits After Taxes|Number of Pounds of Candy Sold|Number of Stores Open at Year End
 ---|---:|---:|---:|---:
@@ -209,8 +203,6 @@ No. of Shares|Company|Cost<br>(000s omitted)|Market<br>(000s omitted)
 
 下表列出了保险业的两个关键数据：
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 ||Yearly Change in Premiums Written (%)|Combined Ratio after Policy-holder Dividends
 ---|---:|---:
 1972|10.2|96.2
@@ -272,8 +264,6 @@ Best的统计数据反映了几乎整个行业的状况。综合比率代表总�
 在伯克希尔，我们已经增加了我们认为适当的损失补充储备金，但近年来这些储备并不充足。重要的是，你必须了解我们的过去所涉及的损失准备提列错误的严重程度。因此，你可以亲眼看到整个过程有多不精确，也可以判断我们是否可能存在一些系统性偏见，以让你对我们当前和未来的数据保持警惕。
 
 下表第一列显示过去五年我们跟各位报告的保险承销业绩，同时并提供一年之后以"如果当时我们知道那么我们认为我们现在知道什么"的基础下的估算数字，而所谓地"我们认为我们现在知道什么"系因为这其中还包含许多对以前发生的损失所作的估计调整，然而，由于前几年的许多索赔过去一年已经得到解决，因此我们对一年后的估计值中所包含的猜测工作要比之前的要少：
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 Year|Underwriting Results as Reported to You|Corrected Figures After One Year’s Experience
 ---|---:|---:

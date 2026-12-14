@@ -65,8 +65,6 @@ John Ringwalt 负责的住宅保险业务 (Home-State) 旗下主要包含五家�
 
 1977 年底，我们旗下保险业务持有的市值超过 500 万美元的投资部位如下：
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 No. of Shares<br>股份数量|Company<br>公司名称|Cost<br>(000’s omitted)<br>成本|Market<br>(000’s omitted)<br>市值
 ---:|---|---:|---:
 220,000|Capital Cities Communications, Inc.|$10,909|$13,228

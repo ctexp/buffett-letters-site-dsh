@@ -16,8 +16,6 @@
 
 伯克希尔公司业绩与标普500指数对比
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Year|Annual Percentage Change in Per-Share Book Value of Berkshire (1)|Percentage Change in S&P 500 with Dividends Included (2)|Relative Results (1)-(2)
 ---|---:|---:|---:
 1965|23.8|10.0|13.8
@@ -66,6 +64,8 @@ Year|Annual Percentage Change in Per-Share Book Value of Berkshire (1)|Percentag
 Compounded Annual Gain -- 1965-2007|21.1%|10.3%|10.8
 Overall Gain -- 1964-2007|400,863%|6,840%
 
+注释：
+
 注：数据为日历年的数据，但以下情况除外：1965 年和 1966 年为截至 9/30 的年度；1967 年为截至 12/31 的 15 个月。
 
 从 1979 年开始，会计规则要求保险公司按市价而不是按成本与市价孰低法对其持有的股权证券进行估值。在本表中，伯克希尔公司截至 1978 年的业绩已经重报，以符合变更后的规则。在所有其他方面，结果均按最初报告的数字计算。
@@ -75,6 +75,8 @@ Overall Gain -- 1964-2007|400,863%|6,840%
 # BERKSHIRE HATHAWAY INC.
 
 致伯克希尔·哈撒韦公司所有股东：
+
+2007 年我们的净值增加了 123 亿美元，A 股与 B 股的每股账面价值均增长了 11%。自现任管理层接手的 43 年以来，账面价值从 19 美元增长到 78,008 美元，年复合增长率约为 21.1%。[^*]
 
 公司2007年的账面价值增加123亿美元，A/B股每股的账面价值增长了11%(标普28.7%)，自现任管理层接手的43年以来，每股账面价值由当初的19美元成长到目前的78008美元，年复合成长率约为21.1%。
 
@@ -100,8 +102,6 @@ Overall Gain -- 1964-2007|400,863%|6,840%
 
 下表显示了这种变迁。首先，我们在表格中按14年为周期，列出每股所含的投资金额以及非保险业务每股收益增长记录，均排除了少数股东权益的部分。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Year|Per-Share Investments|Years|Compounded Annual Gain in Per-Share Investments
 ---|---:|---|---:
 1965|$ 4
@@ -112,8 +112,6 @@ Year|Per-Share Investments|Years|Compounded Annual Gain in Per-Share Investments
 在42年里，我们每股投资金额的年复合收益是27.1％。但是这一趋势，随着我们越来越多的使用可用资金购买整个运营企业，这一趋势一直在下降。
 
 这是我们非保险业务收益增长的记录，同样按每股计算并扣除少数股东权益后的数据。
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 Year|Per Share Pre-Tax Earnings|Years|Compounded Annual Gain in Per-Share Pre-Tax Earnings
 ---|---:|---|---:
@@ -220,8 +218,6 @@ Marmon集团的CEO：FrankPtak，他有一个长期搭档JohnNichols。John从�
 
 在我们1967年首次进入财产/意外保险业务时，在我最疯狂的梦想里也没有我们设想到现在的业务。在我们买下国民保险公司最初的5年，客气地说，我们只是一个缓慢的起跑者，但随后情况发生了变化。下表是我们最初5年和最近5年的情况记录。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Year|Underwriting Profit (Loss) (in millions)|Float (in millions)
 ---|---:|---:
 1967|$ 0.4|$ 18.5
@@ -230,7 +226,7 @@ Year|Underwriting Profit (Loss) (in millions)|Float (in millions)
 1970|(0.4)|39.4
 1971|1.4|65.6
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
+说得客气一点，我们起步很慢。但情况变了。以下是过去五年的记录：
 
 Year|Underwriting Profit (Loss) (in millions)|Float (in millions)
 ---|---:|---:
@@ -268,8 +264,6 @@ Tony今年64岁了，他18岁就加入GEICO。此后的每一天里，他都对�
 
 下面我们展示了我们的四类财产/意外伤害保险的记录。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Insurance Operations|Underwriting Profit(Loss) 2007 (in $ millions)|Underwriting Profit(Loss) 2006 (in $ millions)|Yearend Float 2007 (in $ millions)|Yearend Float 2006 (in $ millions)
 ---|---:|---:|---:|---:
 General Re|$ 555|$ 526|$ 23,009|$ 22,827
@@ -288,8 +282,6 @@ Total|$ 3,374|$ 3,838|$ 58,698|$ 50,887
 稍有不协调的是，中美能源拥有美国第二大房地产经纪商美国家庭服务公司HomeServices，该公司通过20家地区性品牌运营、拥有18,800个房动产经纪人员。去年是房屋销售放缓的一年，而2008年很有可能更缓慢。不过，我们将会继续以划算的价格继续收购优质的经纪公司。
 
 以下是中美能源运营的一些关键数字：
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 ||2007 Earnings (in $ millions)|2006 Earnings (in $ millions)
 ---|---:|---:
@@ -322,8 +314,6 @@ Debt Owed to Berkshire|821|1,055
 
 **资产负债表（百万美元）**
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Assets|Amt.|Liabilities and Equity|Amt.
 ---|---:|---|---:
 Cash and equivalents|$ 2,080|Notes payable|$ 1,278
@@ -337,8 +327,6 @@ Other assets|1,685|Equity|25,485
  ||$ 38,322||$ 38,322
 
 **收益表（百万美元）**
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 Item|2007|2006|2005
 ---|---:|---:|---:
@@ -395,8 +383,6 @@ NetJets品牌凭借其对飞行安全、机上服务和安保方面的承诺，�
 
 Clayton贷款组合的资金一直由伯克希尔提供。对于这笔资金，我们在伯克希尔借款成本上，加收1％信用成本后借给Clayton。去年该费用是8500万美元。扣除该项费用后，Clayton在2007年的税前收益是5.26亿美元。这项交易的另一面是伯克希尔记入8500万美元的收入，记录在下表中"其他"项下。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 (in $ millions)|Pre-Tax Earnings 2007|Pre-Tax Earnings 2006
 ---|---:|---:
 Trading - Ordinary Income|$ 272|$ 274
@@ -416,7 +402,7 @@ Total|$ 1,111|$ 2,095
 
 下面列出到年底我们持有的股票，它们的市值至少是6亿美元。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
+**2007 年 12 月 31 日**
 
 Shares|Company|Percentage of Company Owned|Cost\* (in $ millions)|Market (in $ millions)
 ---:|:---|---:|---:|---:

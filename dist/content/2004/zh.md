@@ -12,9 +12,9 @@
 最后更新时间: "2026-12-14"
 ---
 
-# Berkshire's Corporate Performance vs. the S&P 500
+**注：下表载于印刷版年报中董事长致股东信的对面页，信中亦有引用。**
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
+# Berkshire's Corporate Performance vs. the S&P 500
 
 Year|Annual Percentage Change in Per-Share Book Value of Berkshire (1)|Percentage Change in S&P 500 with Dividends Included (2)|Relative Results (1)-(2)
 ---|---:|---:|---:
@@ -60,6 +60,12 @@ Year|Annual Percentage Change in Per-Share Book Value of Berkshire (1)|Percentag
 2004|10.5|10.9|(.4)
 Average Annual Gain -- 1965-2004|21.9|10.4|11.5
 Overall Gain -- 1964-2004|286,865|5,318
+
+注释：数据为日历年数据，但以下情况除外：1965 年与 1966 年为截至 9 月 30 日的年度；1967 年为截至 12 月 31 日的 15 个月。
+
+从 1979 年开始，会计规则要求保险公司按市价而非原先规定的成本与市价孰低法对持有的股权证券进行估值。本表中伯克希尔截至 1978 年的业绩已按变更后的规则重述；除此之外，其余结果均沿用最初报告的数字。
+
+标准普尔 500 指数的数字是**税前**，而伯克希尔的数字是**税后**。如果像伯克希尔这样的公司只是持有标普 500 并计提相应税款，那么在该指数取得正收益的年份其业绩会落后于指数，而在指数出现负收益的年份则会超过指数。多年累积下来，税负会使总体落后幅度相当可观。
 
 # BERKSHIRE HATHAWAY INC.
 
@@ -113,8 +119,6 @@ Overall Gain -- 1964-2004|286,865|5,318
 
 以下是中美能源的几项重要数据：
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 ||2004 Earnings (in $ millions)<br>2004年收益（百万美元）|2003 Earnings (in $ millions)<br>2003年收益（百万美元）
 ---|---:|---:
 U.K. utilities<br>英国电力|$ 326|$ 289
@@ -155,8 +159,6 @@ Debt Owed to Berkshire<br>应付伯克希尔债务|1,478|1,578
 **严谨的承保人肖像**
 
 **国民保险公司**
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 Year<br>年份|Written Premium (In $ millions)<br>保费收入（百万美元）|No. of Employees at Year-End<br>年末雇员|Ratio of Operating Expenses to Written Premium<br>承保费用率|Underwriting Profit (Loss) as a Percentage of Premiums (Calculated as of year end 2004)\*<br>承保利润率（截至2004年底）
 ---|---:|---:|---:|---:
@@ -242,8 +244,6 @@ Year<br>年份|Written Premium (In $ millions)<br>保费收入（百万美元）
 
 我们的再保险经理人使得我们的竞争优势极大化，再度在去年缴出漂亮的成绩单，我们的浮存金成本甚至低于零，以下是他们的成绩单。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Insurance Operations<br>保险业务|Underwriting Profit 2004 (in $ millions)<br>2004年承保收益|Yearend Float 2004 (in $ millions)<br>2004年末浮存金|Yearend Float 2003 (in $ millions)<br>2003年末浮存金
 ---|---:|---:|---:
 General Re<br>通用再保险|$ 3|$ 23,120|$ 23,654
@@ -282,8 +282,6 @@ Total<br>合计|$ 1,551|$ 46,094|$ 44,220
 
 为了简化起见，我们将 Clayton 所有的收益归类到消费金融项下，虽然它还有一大部分的收益不属于此项。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 (in $ millions)<br>百万美元|Pre-Tax Earnings 2004<br>税前收益2004年|Pre-Tax Earnings 2003<br>税前收益2003年|Interest-bearing Liabilities 2004<br>有息负债2004年|Interest-bearing Liabilities 2003<br>有息负债2003年
 ---|---:|---:|---:|---:
 Trading - Ordinary Income<br>交易-经常性收入|$ 264|$ 355|$ 5,751|$ 7,826
@@ -308,8 +306,6 @@ Total<br>合计|$ 2,334|$ 1,834
 
 **资产负债表(2003年12月31日）单位：百万美元**
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Assets<br>资产|Amt.<br>金额|Liabilities and Equity<br>负债和权益|Amt.<br>金额
 ---|---:|---|---:
 Cash and equivalents<br>现金及其等价物|$ 899|Notes payable<br>应付票据|$ 1,143
@@ -324,8 +320,6 @@ Other assets<br>其他非流动资产|1,044|Equity<br>所有者权益|15,595
 
 **利润表 单位：百万美元**
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Item<br>科目|2004|2003
 ---|---:|---:
 Revenues<br>收入|$ 44,142|$ 32,106
@@ -338,8 +332,6 @@ Net income<br>净利润|$ 1,540|$ 1,344
 这些精挑细选的组合，所销售的产品从冰激凌到波音 737 客机，应有尽有，去年平均净有形资产回报率高达 21.7 %，比起前一年的 20.7% 还要高，特别值得说明的是他们极少运用财务杠杆，他们无疑是最优秀的企业，当然由于我们大多以高于账面价值相当大的幅度买下，因此资产负债表上有大量的未摊销商誉，这使得我们平均账面价值回报率降为 9.9%。
 
 以下是主要经营业务的税前收益明细：
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 (in $ millions)<br>（百万美元）|Pre-Tax Earnings 2004<br>税前收益2004年|Pre-Tax Earnings 2003<br>税前收益2003年
 ---|---:|---:
@@ -398,8 +390,6 @@ NetJets 去年在美国这边的获利还算不错，但大部分的获利却被
 
 2004年12月31日
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Shares<br>股份数量|Company<br>公司名称|Percentage of Company Owned<br>股份占比|Cost\* (in $ millions)|<br>成本\*（百万美元）Market (in $ millions)<br>市值（百万美元）
 ---:|:---|---:|---:|---:
 151,610,700|American Express Company<br>美国运通|12.1|$ 1,470|$ 8,546
@@ -437,8 +427,6 @@ Shares<br>股份数量|Company<br>公司名称|Percentage of Company Owned<br>�
 
 虽然多了以上几项变量，大家可能还是想要了解近两年报告的收益明细。以下数字，除了外汇投资，其余多属已实现资本收益。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Category<br>分类|Pre-Tax Gain (in $ million) 2004<br>税前收益2004年（百万美元）|Pre-Tax Gain (in $ million) 2003<br>税前收益2004年（百万美元）
 ---|---:|---:
 Common Stocks<br>普通股|$ 870|$ 448
@@ -457,8 +445,6 @@ Other<br>其他|(47)|233
 **自律型投资人的典范**
 
 **路易斯·辛普森**
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 Year<br>年份|Return from GEICO Equities<br>盖可保险权益回报率|S&P Return<br>S&P 500权益回报率|Relative Results<br>相对收益
 ---|---:|---:|---:

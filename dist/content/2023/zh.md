@@ -174,8 +174,6 @@
 
 我们每季度都会发布类似下面格式的经营性利润（或损失）摘要。以下是全年汇总：
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 (in \$ millions)|2023|2022
 ---|---:|---:
 Insurance-underwriting|\$ 5,428|\$ (30)
@@ -277,9 +275,13 @@ BNSF每年仅仅**维持**当前的业务水平，所花费的资本开支就要
 
 更重要的是，我们将推出第四版《穷查理宝典》。带回去一本，查理的智慧将会改善你的生活，正如我这样。
 
-# Berkshire's Performance vs. the S&P 500
+2024 年 2 月 24 日
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
+沃伦·E·巴菲特
+
+董事会主席
+
+# Berkshire's Performance vs. the S&P 500
 
 Year|Annual Percentage Change in Per-Share Market Value of Berkshire|Annual Percentage Change in S&P 500 with Dividends Included
 ---|---:|---:
@@ -344,3 +346,5 @@ Year|Annual Percentage Change in Per-Share Market Value of Berkshire|Annual Perc
 2023|15.8|26.3
 Compounded Annual Gain - 1965-2023|19.8%|10.20%
 Overall Gain - 1964-2023|4,384,748%|31,223%
+
+**注释**：数据为日历年数据，但以下情况除外：1965 年与 1966 年为截至 9 月 30 日的年度；1967 年为截至 12 月 31 日的 15 个月。

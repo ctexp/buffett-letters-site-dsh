@@ -10,8 +10,6 @@
 最后更新时间: "1973-03-16"
 ---
 
----
-
 To the Stockholders of Berkshire Hathaway Inc.:
 
 Operating earnings of Berkshire Hathaway during 1972 amounted to a highly satisfactory 19.8% of beginning shareholders’ equity. Significant improvement was recorded in all of our major lines of business, but the most dramatic gains were in insurance underwriting profit. Due to an unusual convergence of favorable factors -- diminishing auto accident frequency, moderating accident severity, and an absence of major catastrophes -- underwriting profit margins achieved a level far above averages of the past or expectations of the future.

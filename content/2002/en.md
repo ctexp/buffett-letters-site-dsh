@@ -65,6 +65,8 @@ The S&P 500 numbers are **pre-tax** whereas the Berkshire numbers are **after-ta
 
 # BERKSHIRE HATHAWAY INC.
 
+**To the Shareholders of Berkshire Hathaway Inc.:
+
 Our gain in net worth during 2002 was S6.1 billion, which increased the per-share book value of both our Class A and Class B stock by 10.0%. Over the last 38 years (that is, since present management took over) per-share book value has grown from $19 to $41,727,a rate of 22.2% compounded annually.[^*]
 
 [^*]: All figures used in this report apply to Berkshire's A shares, the successor to the only stock that the company had outstanding before 1996. The B shares have an economic interest equal to 1/30th that of the A.

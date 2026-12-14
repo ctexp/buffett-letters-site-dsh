@@ -10,8 +10,6 @@
 最后更新时间: "1999-03-01"
 ---
 
----
-
 **BERKSHIRE HATHAWAY INC.**
 
 Our gain in net worth during 1998 was $25.9 billion, which increased the per-share book value of both our Class A and Class B stock by 48.3%. Over the last 34 years (that is, since present management took over) per-share book value has grown from $19 to $37,801, a rate of 24.7% compounded annually.[^1]

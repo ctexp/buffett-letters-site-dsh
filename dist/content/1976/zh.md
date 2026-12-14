@@ -54,8 +54,6 @@
 
 我们在 1976 年 12 月 31 日持有的超过 300 万美元的投资如下：
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 No. of Shares<br>股份数量|Company<br>公司名称|Cost<br>成本
 ---:|---|---:
 141,987|California Water Service Company|$3,608,711

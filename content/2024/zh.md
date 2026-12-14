@@ -86,8 +86,6 @@
 
 以下是我们眼中 2023-2024 年盈利的构成细目。所有计算均扣除了折旧、摊销和所得税。EBITDA 虽是华尔街偏爱的指标，但由于其缺陷，我们并不采用。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 | (in $ millions)                |   2024   |   2023   |
 |:-------------------------------|---------:|---------:|
 | Insurance-underwriting         | \$9,020   | \$5,428   |
@@ -254,8 +252,6 @@
 
 # Berkshire's Performance vs. the S&P 500
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Year|Annual Percentage Change in Per-Share Market Value of Berkshire|Annual Percentage Change in S&P 500 with Dividends Included
 ---|---:|---:
 | 1965 | 49.5%                                 | 10.0%                              |
@@ -320,3 +316,5 @@ Year|Annual Percentage Change in Per-Share Market Value of Berkshire|Annual Perc
 | 2024 | 25.5%                                 | 25.0%                              |
 Compounded Annual Gain - 1965-2024|19.9%|10.4%
 Overall Gain - 1964-2024|5,502,284%|39,054%
+
+**注释**：数据为日历年数据，但以下情况除外：1965 年与 1966 年为截至 9 月 30 日的年度；1967 年为截至 12 月 31 日的 15 个月。

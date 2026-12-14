@@ -106,8 +106,6 @@
 
 而各个公司资本利得损失并不包含在经营收益内，而是汇总于下表最后"已实现出售证券利得"一栏，我们认为单一年度的资本利得并无意义，但多年累计的数字却相当重要。另外，商誉的摊销不计入特定业务作为单独的项目列出。虽然本表列示的方式与一般公认会计原则不尽相同但最后的损益数字却是一致的。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 ||Earnings Before Income Taxes|Earnings Before Income Taxes|Earnings Before Income Taxes|Earnings Before Income Taxes|Net Earnings After Tax|Net Earnings After Tax
 ---:|---:|---:|---:|---:|---:|---:
  ||Total|Total|Berkshire Share|Berkshire Share|Berkshire Share|Berkshire Share
@@ -150,8 +148,6 @@ GEICO保险的特别股利是因为GEICO回购产生的，GEICO要求按持股�
 
 下表显示在1983年底我们持有非控股的股权投资，所有的数字包含100%伯克希尔和80%Wesco的权益， Wesco少数股东部分已扣除：
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 No of Shares|Company|Cost<br>(000s omitted)|Market<br>(000s omitted)
 ---:|---|---:|---:
 690,975|Affiliated Publications, Inc.|$ 3,516|$ 26,603
@@ -192,7 +188,7 @@ No of Shares|Company|Cost<br>(000s omitted)|Market<br>(000s omitted)
 
 此外在周日版部分，我们的渗透率更挤进前三名，比某些大报还高上10-20%，而这并不是一开始就如此的，下表列示Buffalo地区周日版发行量与现在发行量的比较，1977年以前Buffalo周末的市场属于信使快报《Courier-Express》，占据他们收入六成，我们还没出版周日版。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
+**周日平均发行量**
 
 Year|Circulation
 ---:|---:
@@ -231,8 +227,6 @@ See's的经营表现依旧亮丽，该企业拥有一个有价值和稳固的消
 
 所幸最近几个月，成本已受到有效控制，相信1984年的成本增长率将会低于通货膨胀，这自信源自于我们与Chuck Huggins多年来共事的经验，自我们接管的那天就让Chuck负责，他的记录非常出色，如下表所示：
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 52-53 Week Year Ended About December 31|Sales Revenues|Operating Profits After Taxes|Number of Pounds of Candy Sold|Number of Stores Open at Year End
 ---:|---:|---:|---:|---:
 1983 (53 weeks)|$133,531,000|$13,699,000|24,651,000|207
@@ -264,8 +258,6 @@ See's的经营表现依旧亮丽，该企业拥有一个有价值和稳固的消
 
 整个保险行业已经低迷了好几年了，如下表所示：
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 ||Yearly Change in Premiums Written (%)|Combined Ratio after Policy-holder Dividends
 ---:|---:|---:
 1972|10.2|96.2
@@ -280,6 +272,8 @@ See's的经营表现依旧亮丽，该企业拥有一个有价值和稳固的消
 1981|3.9|106.0
 1982 (Revised)|4.4|109.7
 1983 (Estimated)|4.6|111.0
+
+*来源：Best's Aggregates and Averages。*
 
 Best的数据反映了几乎整个行业的经验，包括股份公司、互助公司和互惠公司。综合比率表示保险总成本(损失加上费用)与保费收入的比率;比率低于100表示承保盈利，高于100表示亏损。
 
@@ -342,6 +336,8 @@ Jack Byrne和Bill Snyder在承保领域一贯维持着良好的纪律：包含�
 同时伯克希尔股票的换手率每年约仅3%(扣除券商间交易和捐赠)，也就是说，伯克希尔股东每年所付出的交易成本约占其市值的万分之六，约略为90万美金(这笔金额不少，远低于平均水平)，拆分股票会增加交易成本、降低股东素质、鼓励股价与其内在价值悖离......我们实在想不到任何一点好处。
 
 # 其他
+
+去年我在这一节里登了一则小广告，以招揽潜在的并购对象。在传媒业务中我们常告诉广告主，重复是见效的关键（事实也确实如此），因此这里再把我们的收购标准重述一遍。
 
 去年我登了一小段广告寻求可能的并购对象，在我们的新闻事业，我们告诉广告主重复刊登便会有效果(事实上就是如此)，所以今年我再复述一次我们并购的标准，我们对具以下条件的公司有兴趣：
 

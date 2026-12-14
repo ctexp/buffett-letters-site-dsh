@@ -10,8 +10,6 @@
 最后更新时间: "2024-02-24"
 ---
 
----
-
 # Charlie Munger - The Architect of Berkshire Hathaway
 
 Charlie Munger died on November 28, just 33 days before his 100th birthday.

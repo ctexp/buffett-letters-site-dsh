@@ -10,8 +10,6 @@
 最后更新时间: "2025-02-22"
 ---
 
----
-
 # BERKSHIRE HATHAWAY INC.
 
 To the Shareholders of Berkshire Hathaway Inc.:
@@ -30,13 +28,13 @@ At other times, I've made mistakes when assessing the abilities or fidelity of t
 
 A decent batting average in personnel decisions is all that can be hoped for. The cardinal sin is delaying the correction of mistakes or what Charlie Munger called "thumb-sucking." Problems, he would tell me, cannot be wished away. They require action, however uncomfortable that may be.
 
-<p align="center">* * * * * * * * * * * *</p>
+---
 
 During the 2019-23 period, I have used the words "mistake" or "error" 16 times in my letters to you. Many other huge companies have *never* used either word over that span. Amazon, I should acknowledge, made some brutally candid observations in its 2021 letter. Elsewhere, it has generally been happy talk and pictures.
 
 I have also been a director of large public companies at which "mistake" or "wrong" were forbidden words at board meetings or analyst calls. That taboo, implying managerial perfection, always made me nervous (though, at times, there could be legal issues that make limited discussion advisable. We live in a very litigious society.)
 
-<p align="center">* * * * * * * * * * * *</p>
+---
 
 At 94, it won't be long before Greg Abel replaces me as CEO and will be writing the annual letters. Greg shares the Berkshire creed that a "report" is what a Berkshire CEO annually owes to owners. And he also understands that if you start fooling your shareholders, you will soon believe your own baloney and be fooling yourself as well.
 
@@ -56,13 +54,13 @@ Pete paused as his wife, daughter and I leaned forward. Then he surprised us: "W
 
 The four of us then went to dinner at Omaha's Happy Hollow Club and lived happily ever after. During the next 19 years, Pete shot the lights out. No competitor came close to his performance.
 
-<p align="center">* * * * * * * * * * * *</p>
+---
 
 Every company doesn't have an easy-to-understand business and there are *very* few owners or managers like Pete. And, of course, I expect to make my share of mistakes about the businesses Berkshire buys and sometimes err in evaluating the sort of person with whom I'm dealing.
 
 But I've also had many pleasant surprises in both the potential of the business as well as the ability and fidelity of the manager. And our experience is that a *single* winning decision can make a breathtaking difference over time. (Think GEICO as a business decision, Ajit Jain as a managerial decision and my luck in finding Charlie Munger as a one-of-a-kind partner, personal advisor and steadfast friend.) Mistakes fade away; winners can forever blossom.
 
-<p align="center">* * * * * * * * * * * *</p>
+---
 
 One further point in our CEO selections: I never look at where a candidate has gone to school. Never!
 
@@ -88,7 +86,7 @@ Berkshire's railroad and utility operations, our two largest businesses outside 
 
 Late in the year we increased our ownership of the utility operation from about 92% to 100% at a cost of roughly \$3.9 billion, of which \$2.9 billion was paid in cash with a balance in Berkshire "B" shares.
 
-<p align="center">* * * * * * * * * * * *</p>
+---
 
 All told, we recorded *operating earnings* of \$47.4 billion in 2024. We regularly – endlessly, some readers may groan – emphasize this measure rather than the GAAP-mandated earnings that are reported on page K-68.
 
@@ -124,7 +122,7 @@ Note one crucial factor allowing this record-shattering payment: Berkshire share
 
 For sixty years, Berkshire shareholders endorsed continuous reinvestment and that enabled the company to build its taxable income. Cash income-tax payments to the U.S. Treasury, miniscule in the first decade, now aggregate more than\$101 *billion* . . . and counting.
 
-<p align="center">* * * * * * * * * * * *</p>
+---
 
 Huge numbers can be hard to visualize. Let me recast the \$26.8 billion that we paid last year.
 
@@ -144,7 +142,7 @@ With marketable equities, it is easier to change course when I make a mistake. B
 
 With controlled companies, we can dictate these decisions, *but* we have far less flexibility in the disposition of mistakes. In reality, Berkshire almost never sells controlled businesses unless we face what we believe to be unending problems. An offset is that some business owners seek out Berkshire because of our steadfast behavior. Occasionally, that can be a decided plus for us.
 
-<p align="center">* * * * * * * * * * * *</p>
+---
 
 Despite what some commentators currently view as an extraordinary cash position at Berkshire, the great majority of your money remains in equities. That preference won't change. While our ownership in *marketable* equities moved downward last year from $354 billion to $272 billion, the value of our non-quoted controlled equities increased somewhat and remains far greater than the value of the *marketable* portfolio.
 
@@ -154,7 +152,7 @@ Paper money can see its value evaporate if fiscal folly prevails. In some countr
 
 Businesses, as well as individuals with desired talents, however, will usually find a way to cope with monetary instability as long as their goods or services are desired by the country's citizenry. So, too, with personal skills. Lacking such assets as athletic excellence, a wonderful voice, medical or legal skills or, for that matter, *any* special talents, I have had to rely on equities throughout my life. In effect, I have depended on the success of American businesses and I will continue to do so.
 
-<p align="center">* * * * * * * * * * * *</p>
+---
 
 One way or another, the sensible – better yet imaginative – deployment of savings by citizens is required to propel an ever-growing societal output of desired goods and services. This system is called capitalism. It has its faults and abuses – in certain respects more egregious now than ever – but it also can work wonders unmatched by other economic systems.
 
@@ -166,7 +164,7 @@ The American process has *not* always been pretty – our country has forever ha
 
 From a base of only four million people – and despite a brutal internal war early on, pitting one American against another – America changed the world in the blink of a celestial eye.
 
-<p align="center">* * * * * * * * * * * *</p>
+---
 
 In a *very* minor way, Berkshire shareholders have participated in the American miracle by foregoing dividends, thereby electing to reinvest rather than consume. Originally, this reinvestment was tiny, almost meaningless, but over time, it mushroomed, reflecting the mixture of a sustained culture of savings, combined with the magic of long-term compounding.
 
@@ -174,7 +172,7 @@ Berkshire's activities now impact all corners of our country. And we are not fin
 
 *However*, as Charlie and I have always acknowledged, Berkshire would not have achieved its results in any locale except America whereas America would have been every bit the success it has been if Berkshire had never existed.
 
-<p align="center">* * * * * * * * * * * *</p>
+---
 
 So thank you, Uncle Sam. Someday your nieces and nephews at Berkshire hope to send you even larger payments than we did in 2024. Spend it wisely. Take care of the many who, for no fault of their own, get the short straws in life. They deserve better. And never forget that we need you to maintain a stable currency and that result *requires* both wisdom and vigilance on your part.
 
@@ -196,7 +194,7 @@ We are not deterred by the dramatic and growing loss payments sustained by our a
 
 Under Ajit, our insurance operation has blossomed from an obscure Omaha-based company into a world leader, renowned for both its taste for risk and its Gibraltar-like financial strength. Moreover, Greg, our directors and I all have a *very* large investment in Berkshire in relation to any compensation we receive. We do *not* use options or other one-sided forms of compensation; if *you* lose money, so do we. This approach encourages caution but does *not* ensure foresight.
 
-<p align="center">* * * * * * * * * * * *</p>
+---
 
 P/C insurance *growth* is dependent on increased economic risk. No risk – no need for insurance.
 
@@ -204,13 +202,13 @@ Think back only 135 years when the world had no autos, trucks or airplanes. Now 
 
 It would be foolish – make that madness – to write ten-year policies for these coverages, but we believe one-year assumption of such risks is generally manageable. If we change our minds, we will change the contracts we offer. During my lifetime, auto insurers have generally abandoned one-year policies and switched to the six-month variety. This change *reduced* float but allowed more intelligent underwriting.
 
-<p align="center">* * * * * * * * * * * *</p>
+---
 
 *No* private insurer has the willingness to take on the amount of risk that Berkshire can provide. At times, this advantage can be important. But we also need to *shrink* when prices are inadequate. We must *never* write inadequately-priced policies in order to stay in the game. That policy is corporate suicide.
 
 Properly pricing P/C insurance is part art, part science and is definitely not a business for optimists. Mike Goldberg, the Berkshire executive who recruited Ajit, said it best: "We want our underwriters to daily come to work nervous, but not paralyzed."
 
-<p align="center">* * * * * * * * * * * *</p>
+---
 
 All things considered, we like the P/C insurance business. Berkshire can financially and psychologically handle extreme losses without blinking. We are also not dependent on reinsurers and that gives us a material and enduring cost advantage. Finally, we have outstanding managers (no optimists) and are particularly well-situated to utilize the substantial sums P/C insurance delivers for investment.
 
@@ -252,7 +250,7 @@ Even with three young children to manage, Carrie immediately said "yes." Consequ
 
 Carrie refused any payment for her extensive work on the new "Charlie" edition. I suggested she and I co-sign 20 copies to be given to any shareholder contributing $5,000 to the Stephen Center that serves homeless adults and children in South Omaha. The Kizer family, beginning with Bill Kizer, Sr., my long-time friend and Carrie's grandfather, have for decades been assisting this worthy institution. Whatever is raised through the sale of the 20 autographed books, I will match.
 
-<p align="center">* * * * * * * * * * * *</p>
+---
 
 Becky Quick will cover our somewhat re-engineered gathering on Saturday. Becky knows Berkshire like a book and always arranges interesting interviews with managers, investors, shareholders and an occasional celebrity. She and her CNBC crew do a great job of both transmitting our meetings worldwide and archiving much Berkshire-related material. Give our director, Steve Burke, credit for the archive idea.
 
@@ -262,7 +260,7 @@ Greg and Ajit will join me in answering questions and we will take a half-hour b
 
 You can find the full details regarding weekend activities on page 16. Note particularly the always-popular Brooks run on Sunday morning. (I will be sleeping.)
 
-<p align="center">* * * * * * * * * * * *</p>
+---
 
 My wise and good-looking sister, Bertie, of whom I wrote last year, will be attending the meeting along with two of her daughters, both good-looking as well. Observers all agree that the genes producing this dazzling result flow down *only* the female side of the family. (Sob.)
 
@@ -272,7 +270,7 @@ But Bertie regularly one-ups me by asserting that she enjoys an additional benef
 
 But I have suspicions. At the meeting I can't see much from the stage, and I would appreciate it if attendees would keep an eye on Bertie. Let me know if the cane is really doing its job. My bet is that she will be *surrounded* by males. For those of a certain age, the scene will bring back memories of Scarlett O'Hara and her horde of male admirers in *Gone with the Wind*.
 
-<p align="center">* * * * * * * * * * * *</p>
+---
 
 The Berkshire directors and I immensely enjoy having you come to Omaha, and I predict that you will have a good time and likely make some new friends.
 

@@ -10,8 +10,6 @@
 最后更新时间: "1989-02-28"
 ---
 
----
-
 **BERKSHIRE HATHAWAY INC.**
 
 To the Shareholders of Berkshire Hathaway Inc.:
@@ -237,11 +235,11 @@ Below we list our common stock holdings having a value over $100 million, not in
 
 No of Shares<br>股份数量|Company<br>公司名称|Cost<br>成本(000s omitted)|Market<br>市值(000s omitted)
 ---:|---|---:|---:
-3,000,000|Capital Cities/ABC, Inc.</be>大都会/美国广播公司|$ 517,500|$ 1,086,750
-14,172,500|The Coca-Cola Company</be>可口可乐|592,540|632,448
-2,400,000|Federal Home Loan Mortgage Corporation Preferred</be>联邦住房抵押贷款公司（简称“房地美”）\*|71,729|121,200
-6,850,000|GEICO Corporation</be>政府雇员保险公司（简称“盖可保险”）|45,713|849,400
-1,727,765|The Washington Post Company</be>华盛顿邮报|9,731|364,126
+3,000,000|Capital Cities/ABC, Inc.</b>大都会/美国广播公司|$ 517,500|$ 1,086,750
+14,172,500|The Coca-Cola Company</b>可口可乐|592,540|632,448
+2,400,000|Federal Home Loan Mortgage Corporation Preferred</b>联邦住房抵押贷款公司（简称“房地美”）\*|71,729|121,200
+6,850,000|GEICO Corporation</b>政府雇员保险公司（简称“盖可保险”）|45,713|849,400
+1,727,765|The Washington Post Company</b>华盛顿邮报|9,731|364,126
 
 *\* Although nominally a preferred stock, this security is financially equivalent to a common stock.*
 

@@ -52,8 +52,6 @@
 
 下表系伯克希尔的报告收益，去年我们曾向各位说明过，伯克希尔持有蓝筹印花 60% 的股权，后者又持有 80% 的 Wesco 金融公司，表中显示各个业务的收益合计数，以及伯克希尔依持股比例可分得的部分，各业务的投资损益则不包含在经营收益项下，而是加总列在已实现资本利得项下。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 ||Earnings Before Income Taxes|Earnings Before Income Taxes|Earnings Before Income Taxes|Earnings Before Income Taxes|Net Earnings After Tax|Net Earnings After Tax
 ---|---:|---:|---:|---:|---:|---:
  ||Total|Total|Berkshire Share|Berkshire Share|Berkshire Share|Berkshire Share
@@ -125,8 +123,6 @@ Realized Securities Gain|10,648|13,796|9,614|13,395|6,829|9,190
 最近这几年，我们花了相当大的篇幅谈到集团保险业的相关投资，主要是因为这些保险公司由于被投资公司缴出漂亮的成绩单而表现优异，这些被投资公司的保留收益，虽然未能反应在我们的财务报表之上，但实际上却不断地累积，目前的金额已到了极为可观的地步，我们有信心，这些管理阶层将会有效地运用保留下来的每一分钱，并将其留存的每一美元转化为一美元或更多的后续市场价值，在某种程度上，我们未实现的收益正反映了这一过程。
 
 以下是年末市值超过 500 万美元的股权投资：
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 No of Shares|Company|Cost<br>(000s omitted)|Market<br>(000s omitted)
 ---:|---|---:|---:

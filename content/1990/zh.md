@@ -12,6 +12,8 @@
 最后更新时间: "2026-12-14"
 ---
 
+**伯克希尔·哈撒韦公司**
+
 **致伯克希尔·哈撒韦公司股东：**
 
 去年我们曾经预测过，伯克希尔的帐面价值在未来的三年内有可能会减少，结果在1990年的下半年我们差点就证明了这项预测的真实性，还好年底前股票价格的上涨使得我们公司的净值增长3.62亿美元，或增长了7.3%(标普跌3.1%)。自从现任管理层接手的26年以来，每股帐面价值从19.46美元增长到现在的4,612.06美元，年复合增长率约为23.2%。
@@ -39,8 +41,6 @@
 下表显示伯克希尔报告收益的主要来源，在这张表中商誉摊销和购买法会计调整数会从个别被投资公司分离出来，单独加总列示，之所以这样做是为了让旗下各业务的收益状况，不因我们的投资而有所影响，过去我一再地强调我们认为这样的表达方式，较之GAAP要求以个别企业基础做调整，不管是对投资者或是管理者来说，更有帮助，当然最后损益加总的数字仍然会与经会计师查核的数字一致。
 
 年报中还有企业个别部门的信息，有关Wesco公司的信息，我强烈建议大家可以看看查理·芒格所写的信，里面包含我看过对银行产业写的最详尽精辟的分析。
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 ||Pre-Tax Earnings|Pre-Tax Earnings|Berkshire's Share of Net Earnings (after taxes and minority interests)|Berkshire's Share of Net Earnings (after taxes and minority interests)
 ---|---:|---:|---:|---:
@@ -182,8 +182,6 @@ Total Earnings - all entities|$ 516,466|$ 617,224|$ 394,093|$ 447,477
 
 下表是财产意外险业的最新的几项重要指数：
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Year|Yearly Change in Premiums Written (%)|Statutory Combined Ratio After Policyholder Dividends|Yearly Change in Incurred Losses (%)|Inflation Rate Measured by GNP Deflator (%)
 ---|---:|---:|---:|---:
 1981|3.8|106.0|6.5|9.6
@@ -196,6 +194,8 @@ Year|Yearly Change in Premiums Written (%)|Statutory Combined Ratio After Policy
 1988|4.4|105.4|5.5|3.3
 1989 (Revised)|3.2|109.2|7.7|4.1
 1990 (Est.)|4.5|109.8|5.0|4.1
+
+*来源：A.M. Best 公司。*
 
 综合比率代表的是保险的总成本(损失加上费用)占保费收入的比率，100以下代表会有承保收益，100以上代表会有承保亏损，比率越高，年份越差。若把持有保费收入浮存金所产生的投资收益(扣除股东权益部分所产生的收益)列入考量，损益两平的范围大概是在107-111之间。
 
@@ -242,8 +242,6 @@ Year|Yearly Change in Premiums Written (%)|Statutory Combined Ratio After Policy
 这种承保损失/浮存金比率跟其它保险业常用的绩效衡量统计数字一样，必须要有一段相当长的时间才有意义，单季或甚至是单一年度的数字，会因为估计的成份太浓而无参考价值，但是只要时间一拉长，这个比率就可以告诉我们保险营运所产生浮存金的资金成本，若资金成本低就代表这是一家好公司，相反地就是一家烂公司。
 
 下表是我们进入保险业后，每年的承保损失统计(若有的话)，以及每年平均持有的浮存金数量，从这个表我们可以很轻易地算出保险业务所产生的浮存金其资金成本是多少。
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 Year|Underwriting Loss (1) (In $ Millions)|Average Float (2) (In $ Millions)|Approximate Cost of Funds (Ratio of 1 to 2)|Yearend Yield on Long-Term Govt. Bonds
 ---|---:|---:|---:|---:
@@ -295,8 +293,6 @@ Year|Underwriting Loss (1) (In $ Millions)|Average Float (2) (In $ Millions)|App
 # 投资业务
 
 下表是我们超过一亿美元以上的普通股投资，一部分的投资系属于伯克希尔拥有不到100%的投资。
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 No of Shares|Company|Cost<br>(000s omitted)|12/31/90 Market<br>(000s omitted)
 ---:|---|---:|---:
@@ -516,8 +512,6 @@ D. 企业的现金部位也会因此大大地增强，每年不但不再有2.5�
 
 为了显示新方案对于公司获利能力的影响到底有多大？我们特别列出1935年分别在两种不同基础下的损益状况：
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Items|A. As Reported|B. Pro-Forma Giving Effect to Changes Proposed Herewith
 ---|---:|---:
 Gross Receipts from all Sources (Including Inter-Company)|$ 765,000,000|$ 765,000,000
@@ -532,8 +526,6 @@ Average Shares Outstanding|8,703,252|11,203,252
 Earned Per Share|($2.76)|$49.80
 
 为了配合有点老旧的会计原则，下表是美国钢铁1935年12月31日的合并资产负债表，在经过新会计方案调整后的资产负债科目状况。
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 Items|Amount
 ---|---:

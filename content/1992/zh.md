@@ -12,6 +12,8 @@
 最后更新时间: "2026-12-14"
 ---
 
+**伯克希尔·哈撒韦公司**
+
 **致伯克希尔·哈撒韦公司所有股东：**
 
 本公司 1992 年的账面价值增长了 20.3%（标普7.6%），自现任管理层接手的 28 年以来，每股账面价值由当初的 19 美元成长到目前的 7,745 美元，年复合成长率约为  23.6%。
@@ -70,8 +72,6 @@
 
 下表显示伯克希尔报告收益的主要来源，在这张表中商誉的摊销数与购买法会计调整数会从个别被投资公司分离出来，单独加总列示，之所以这样做是为了让旗下各事业的收益状况，不因我们的投资而有所影响，过去我一再地强调我们认为这样的表达方式，较之一般公认会计原则要求以个别企业基础做调整，不管是对投资者或是管理者来说，更有帮助，当然最后损益加总的数字仍然会与经会计师查核的数字一致。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 ||Pre-Tax Earnings<br>税前收益|Pre-Tax Earnings<br>税前收益|Berkshire's Share of Net Earnings (after taxes and minority interests)<br>税后收益（伯克希尔应占）|Berkshire's Share of Net Earnings (after taxes and minority interests)<br>税后收益（伯克希尔应占）
 ---|---:|---:|---:|---:
 (000s omitted)<br>（以千美元计）|1992|1991|1992|1991
@@ -115,8 +115,6 @@ Total Earnings - all entities所有实体收益合计|$ 550,617|$ 592,986|$ 407,
 
 各位可以从下表看出我们是如何计算透视收益的，不过我还是要提醒各位这些数字非常粗糙，（被投资公司所分配的股利收入已经包含在保险业务的净投资收益项下）。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Berkshire's Major Investees<br>伯克希尔主要投资公司|Berkshire's Approximate Ownership at Yearend<br>伯克希尔年末近似所有权|Berkshire's Approximate Ownership at Yearend<br>伯克希尔年末近似所有权|Berkshire's Share of Undistributed Operating Earnings<br>伯克希尔应占未分配收益|Berkshire's Share of Undistributed Operating Earnings<br>伯克希尔应占未分配收益
 ---|---:|---:|---:|---:
 (in millions)<br>（百万美元）|1992|1991|1992|1991
@@ -144,8 +142,6 @@ Total look-through earnings of Berkshire<br>伯克希尔透视盈余合计|||$ 6
 # 保险业务
 
 以下是我们惯用的财产保险行业主要数据表的更新版：[^1]
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 ||Yearly Change in Premiums Written (%)<br>承保保费年度变化（%）|Combined Ratio After Policyholder Dividends<br>扣除投保人分红后的综合比率
 ---|---:|---:
@@ -188,8 +184,6 @@ Total look-through earnings of Berkshire<br>伯克希尔透视盈余合计|||$ 6
 
 下表是我们在 1967 年进入保险业后，浮存金的成本统计：
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Year<br>年度|Underwriting Loss (1) (In $ Millions)<br>承保损失（1）（百万美元）|Average Float (2) (In $ Millions)<br>平均浮存金规模（2）（百万美元）|Approximate Cost of Funds (Ratio of 1 to 2)<br>浮存金近似成本|Yearend Yield on Long-Term Govt. Bonds<br>长期政府债券收益率
 ---|---:|---:|---:|---:
 1967|profit<br>盈利|$ 17.3|less than zero<br>小于0|5.50%
@@ -228,8 +222,6 @@ Year<br>年度|Underwriting Loss (1) (In $ Millions)<br>承保损失（1）（�
 # 股票投资
 
 下表是我们超过一亿美元以上的普通股投资，一部分的投资系属于伯克希尔子公司所持有。
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 Shares<br>股份数量|Company<br>公司名称|Cost 12/31/92 (000s omitted)<br>成本 1992年12月31日（千美元）|Market 12/31/92 (000s omitted)<br>市值 1992年12月31日（千美元）
 ---:|:---|---:|---:
@@ -281,8 +273,6 @@ Shares<br>股份数量|Company<br>公司名称|Cost 12/31/92 (000s omitted)<br>�
 # 固定收益证券
 
 下表是我们持有的主要固定收益证券仓位：
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 Issuer<br>发行公司|Cost of Preferreds and Amortized Value of Bonds (000s omitted)<br>成本（千美元）|Market (000s omitted)<br>市值（千美元）
 ---|---:|---:

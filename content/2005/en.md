@@ -10,8 +10,6 @@
 最后更新时间: "2006年2月28日"
 ---
 
----
-
 **Note: The following table appears in the printed Annual Report on the facing page of the Chairman's Letter.**
 
 # Berkshire's Corporate Performance vs. the S&P 500
@@ -302,6 +300,8 @@ Total<br>合计|$ 588|$ 2,334
 
 Our activities in this part of Berkshire cover the waterfront. Let's look, though, at a summary balance sheet and earnings statement for the entire group.
 
+**Balance Sheet 12/31/05 (in $ millions)** **
+
 Assets<br>资产|Amt.|Liabilities and Equity<br>负债|Amt.
 ---|---:|---|---:
 Cash and equivalents<br>现金及其等价物|$ 1,004|Notes payable<br>应付票据|$ 1,469
@@ -313,6 +313,8 @@ Goodwill and other intangibles<br>商誉及无形资产|9,260|Deferred taxes<br>
 Fixed assets<br>固定资产|7,148|Term debt and other liabilities<br>长期及其他负债|2,188
 Other assets<br>其他非流动资产|1,021|Equity<br>所有者权益|16,839
  |合计|$ 26,205|合计|$ 26,205
+
+**Earnings Statement (in $ millions)** **
 
 Item|2005|2004|2003
 ---|---:|---:|---:

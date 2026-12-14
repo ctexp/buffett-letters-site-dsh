@@ -10,8 +10,6 @@
 最后更新时间: "1997-02-28"
 ---
 
----
-
 **BERKSHIRE HATHAWAY INC.**
 
 **Chairman's Letter**

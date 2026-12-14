@@ -97,6 +97,18 @@ def main() -> int:
         "dataFiles": data,
         "distBytes": sum(p.stat().st_size for p in dist.rglob("*") if p.is_file()),
     }
+    # Stamp asset URLs so a redeploy never serves a stale app.js / data file
+    # from the browser cache while the JSON it parses has already changed.
+    build_id = dt.datetime.now().strftime("%Y%m%d%H%M%S")
+    for name in ("index.html", "reader.html", "help.html"):
+        page = dist / name
+        if not page.exists():
+            continue
+        html = page.read_text(encoding="utf-8")
+        html = html.replace("./app.js", "./app.js?v=" + build_id)
+        html = html.replace("./styles.css", "./styles.css?v=" + build_id)
+        page.write_text(html, encoding="utf-8")
+
     (dist / "build.json").write_text(json.dumps(stamp, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(stamp, ensure_ascii=False))
     return 0

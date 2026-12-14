@@ -12,6 +12,8 @@
 最后更新时间: "2026-12-14"
 ---
 
+**伯克希尔·哈撒韦公司**
+
 致伯克希尔·哈撒韦公司全体股东：
 
 1981 年的经营收益约为 3,970 万美元，期初股本回报率(持有股权投资以原始成本计)从去年的 17.8% 滑落至 15.2% 。我们的新计划是让所有股东皆能指定捐赠的慈善机构(详如后述)，这使得当年度收益减少 90 万美元，往后将视我们公司所得税负状况决定捐赠的金额，但该计划 1980 年还未启动。
@@ -131,8 +133,6 @@
 
 下表显示伯克希尔报告收益的主要来源，其中伯克希尔拥有蓝筹印花 60%  的股权，而后者又拥有 Wesco 金融 80% 的股权。该表显示了各个业务实体的经营收益，以及伯克希尔在这些收益中所占份额。任何业务实体因异常出售资产而产生的所有重大损益都汇总在表最后"已实现出售证券利得"一栏，不计入经营收益。虽然本表列示的方式与一般公认会计原则不尽相同，但最后的损益数字却是一致的。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 ||Earnings Before Income Taxes|Earnings Before Income Taxes|Earnings Before Income Taxes|Earnings Before Income Taxes|Net Earnings After Tax|Net Earnings After Tax
 ---:|---:|---:|---:|---:|---:|---:
  ||Total|Total|Berkshire Share|Berkshire Share|Berkshire Share|Berkshire Share
@@ -169,8 +169,6 @@ BlueChip 及 Wesco 两家公司本身是公开发行公司，按规定编有自�
 就像先前我们所提到的，不具控制权的股权投资其已分配的收益已列示于保险业务的投资收益之中，但我们不控制的公司的未分配收益现在与上表中详述的经营收益一样重要。
 
 下表列示的是那些我们不具控制权的股权投资的持股，这些非控制业务仅分配收益(股息)包含在我们的收益中：
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 No of Shares|Company|Cost<br>(000s omitted)|Market<br>(000s omitted)
 ---:|---:|---:|---:
@@ -213,8 +211,6 @@ No of Shares|Company|Cost<br>(000s omitted)|Market<br>(000s omitted)
 
 下表反映一般同业所面临的情势，综合比率表示所有营运成本加上理赔损失占保费收入的比率，比率低于 100 表示承保盈利，反之则承保亏损：
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Year|Yearly Change in Premium Written (%)|Yearly Change in Premium Earned (%)|Combined Ratio after Policy-holder Dividends
 ---:|---:|---:|---:
 1972|10.2|10.9|96.2
@@ -227,6 +223,8 @@ Year|Yearly Change in Premium Written (%)|Yearly Change in Premium Earned (%)|Co
 1979|10.3|10.4|100.6
 1980|6.0|7.8|103.1
 1981|3.6|4.1|105.7
+
+*来源：Best's Aggregates and Averages。*
 
 诚如 Pogo 所说："未来绝不会与过去相同"。现在的定价趋势已注定日后悲惨的结果，尤其若因近几年无重大灾难所得的喘息机会结束时。保险承保的情况反而却因行业运气好(而非运气坏)而越来越差：近几年来飓风大多仅停留在海上，汽车司机也减少了驾车出行的次数。但现实不会永远有利于我们（指承保人）。[^1]
 

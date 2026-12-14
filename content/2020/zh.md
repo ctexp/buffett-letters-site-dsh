@@ -12,7 +12,7 @@
 最后更新时间: "2026-12-14"
 ---
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
+**伯克希尔与标普 500 的业绩对比**
 
 Year|Annual Percentage Change in Per-Share Market Value of Berkshire|Annual Percentage Change in S&P 500 with Dividends Included
 ---|---:|---:
@@ -74,6 +74,8 @@ Year|Annual Percentage Change in Per-Share Market Value of Berkshire|Annual Perc
 2020|2.4|18.4
 Compounded Annual Gain -- 1965-2020|20.0%|10.2%
 Overall Gain -- 1964-2020|2,810,526%|23,454%
+
+**注：** 数据为日历年数据，但以下情况除外：1965 年与 1966 年为截至 9 月 30 日的年度；1967 年为截至 12 月 31 日的 15 个月。
 
 # BERKSHIRE HATHAWAY INC.
 
@@ -178,8 +180,6 @@ Overall Gain -- 1964-2020|2,810,526%|23,454%
 
 下面我们列出了15笔年底市值最大的普通股投资。我们没有把我们持有的卡夫亨氏325,442,152股列在其中，因为伯克希尔是卡夫亨氏控股集团中的一份子，因此必须使用权益法来入账。按照通用会计准则规定，在伯克希尔的资产负债表上，我们持有卡夫亨氏控股的账面价值为133亿美元，这一数字意味着，2020年12月31日，伯克希尔拥有的卡夫亨氏经审计净资产份额的价值。但请注意，这一天，相应份额的股票市值只有113亿美元。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Shares\*|Company|Percentage of Company Owned|Cost at 12/31/20 (in millions)\*\*|Market at 12/31/20 (in millions)
 ---:|---|---:|---:|---:
 25,533,082|AbbVie Inc.|1.4|$ 2,333|$ 2,736
@@ -199,6 +199,12 @@ Shares\*|Company|Percentage of Company Owned|Cost at 12/31/20 (in millions)\*\*|
 146,716,496|Verizon Communications Inc.|3.5|8,691|8,620
  ||Others\*\*\*||29,458|40,585
  ||Total Equity Investments Carried at Market||$ 108,620|$ 281,170
+
+\* 不含伯克希尔子公司养老基金持有的股份。
+
+\*\* 这是我们的实际买入价，也是我们的计税基础。
+
+\*\*\* 含对西方石油公司的 100 亿美元投资，由优先股与购买普通股的认股权证组成，目前这组资产估值约为 90 亿美元。
 
 # 双城故事
 

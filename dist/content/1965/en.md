@@ -10,8 +10,6 @@
 最后更新时间: "1965-11-09"
 ---
 
----
-
 November 9, 1965
 
 To the Stockholders of Berkshire Hathaway Inc.:

@@ -10,8 +10,6 @@
 最后更新时间: "1971-03-15"
 ---
 
----
-
 **Berkshire Hathaway Inc.**
 
 March 15, 1971

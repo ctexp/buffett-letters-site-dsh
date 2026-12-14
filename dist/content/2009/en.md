@@ -10,8 +10,6 @@
 最后更新时间: "2010-02-26"
 ---
 
----
-
 **Berkshire's Corporate Performance vs. the S&P 500**
 
 Year|Annual Percentage Change in Per-Share Book Value of Berkshire (1)|Annual Percentage Change in S&P 500 with Dividends Included (2)|Relative Results (1)-(2)

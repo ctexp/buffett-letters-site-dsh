@@ -53,7 +53,7 @@
   var letterCache = {};
   function loadLetter(year) {
     if (letterCache[year]) return Promise.resolve(letterCache[year]);
-    return fetch(BASE + 'content/' + year + '/letter.json', { cache: 'force-cache' })
+    return fetch(BASE + 'content/' + year + '/letter.json', { cache: 'default' })
       .then(function (r) {
         if (!r.ok) throw new Error('HTTP ' + r.status);
         return r.json();
@@ -67,7 +67,7 @@
   /* ------------------------------------------------------------ index page */
 
   function initIndex() {
-    fetch(BASE + 'data/letters.json', { cache: 'force-cache' })
+    fetch(BASE + 'data/letters.json', { cache: 'default' })
       .then(function (r) { return r.json(); })
       .then(function (data) {
         state.letters = data.letters || [];
@@ -208,7 +208,7 @@
   function preloadSearchIndex() {
     if (searchLoading) return;
     searchLoading = true;
-    fetch(BASE + 'data/search.json', { cache: 'force-cache' })
+    fetch(BASE + 'data/search.json', { cache: 'default' })
       .then(function (r) { return r.json(); })
       .then(function (data) {
         searchRows = data.rows || [];
@@ -350,7 +350,7 @@
     if (!year) { window.location.replace('./index.html'); return; }
     var focusSeg = parseInt(params.get('seg'), 10);
 
-    fetch(BASE + 'data/letters.json', { cache: 'force-cache' })
+    fetch(BASE + 'data/letters.json', { cache: 'default' })
       .then(function (r) { return r.json(); })
       .then(function (data) {
         state.letters = (data.letters || []).sort(function (a, b) { return a.year - b.year; });
@@ -430,6 +430,8 @@
       showNotice('这封信目前只有英文原文，中文译文待导入。');
     } else if (!hasEn) {
       showNotice('这封信目前只有中文译文，英文原文待导入。');
+    } else if (letter.segments.some(function (s) { return s.kind === 'table'; })) {
+      showNotice('提示：原信财务表格在两侧均保留英文原样，数字与科目名称未逐格翻译。');
     } else {
       showNotice('');
     }

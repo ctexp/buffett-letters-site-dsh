@@ -12,9 +12,9 @@
 最后更新时间: "2026-12-14"
 ---
 
-# Berkshire's Corporate Performance vs. the S&P 500
+**注：下表载于印刷版年报中董事长致股东信的对面页，信中亦有引用。**
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
+# Berkshire's Corporate Performance vs. the S&P 500
 
 Year|Annual Percentage Change in Per-Share Book Value of Berkshire (1)|Percentage Change in S&P 500 with Dividends Included (2)|Relative Results (1)-(2)
 ---|---:|---:|---:
@@ -59,11 +59,19 @@ Year|Annual Percentage Change in Per-Share Book Value of Berkshire (1)|Percentag
 Average Annual Gain -- 1965-2002|22.2|10.0|12.2
 Overall Gain -- 1964-2002|214,433|3,663
 
+注释：数据为日历年数据，但以下情况除外：1965 年与 1966 年为截至 9 月 30 日的年度；1967 年为截至 12 月 31 日的 15 个月。
+
+从 1979 年开始，会计规则要求保险公司按市价而非原先规定的成本与市价孰低法对持有的股权证券进行估值。本表中伯克希尔截至 1978 年的业绩已按变更后的规则重述；除此之外，其余结果均沿用最初报告的数字。
+
+标准普尔 500 指数的数字是**税前**，而伯克希尔的数字是**税后**。如果像伯克希尔这样的公司只是持有标普 500 并计提相应税款，那么在该指数取得正收益的年份其业绩会落后于指数，而在指数出现负收益的年份则会超过指数。
+
 # BERKSHIRE HATHAWAY INC.
 
-**To the Shareholders of Berkshire Hathaway Inc.: 致伯克希尔·哈撒韦公司股东：
+致伯克希尔·哈撒韦公司股东：
 
 公司2002年的账面价值增加61亿美元，A/B股每股账面价值增加10.0%（标普下跌22.1%）[^1]，自现任管理层接手的38年以来，每股账面价值由当初的19美元增长到现在的41727美元，年复合增长率为22.2%。
+
+[^*]：本报告中所有数字均适用于伯克希尔的 A 股，A 股是公司 1996 年之前唯一流通股份的继承者。B 股的经济利益相当于 A 股的三十分之一。
 
 从任何角度来看，2002年都是丰收的一年，后面我会再详加说明，以下是几点总结：
 
@@ -167,7 +175,7 @@ MEHC的CEO大卫·索科尔（Dave Sokol）及其搭档格雷格·阿贝尔（Gr
 
 下表中所显示的数字（有所缺失，并不完整），是伯克希尔自取得国民保险公司经营权，进入保险事业36年以来，各不同分部所贡献的浮存金（其中传统业务包含在其它主险项下）。在这张计算浮存金的表中——相对于收到的保费，我们持有的浮存金规模更为庞大——我们将所有的损失准备金、损失调整准备金、已承担再保险的持有资金、未到期责任准备金加总后，再扣除相关应收账款，预付并购成本、预付税金、适用于已承担再保险下的相关递延费用，从而得出浮存金的数额。（搞明白了吗？）
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
+年末浮存金（百万美元）
 
 Year|GEICO|General Re|Other Reinsurance|Other Primary|Total
 ---|---:|---:|---:|---:|---:
@@ -247,8 +255,6 @@ Year|GEICO|General Re|Other Reinsurance|Other Primary|Total
 
 下表显示伯克希尔账列收益的主要来源。大家或许已经发现，2002年的“购买法会计调整数”大幅减少，其原因在于GAAP会计规则已经过修正，不再要求商誉必须摊销，此举将使得我们的帐面收益增加，只是这对实质的经济收益一点影响也没有。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 ||Pre-Tax Earnings|Pre-Tax Earnings|Berkshire's Share of Net Earnings (after taxes and minority interests)|Berkshire's Share of Net Earnings (after taxes and minority interests)
 ---|---:|---:|---:|---:
 (in millions)|2002|2001|2002|2001
@@ -277,6 +283,12 @@ Operating Earnings|6,010|453|3,903|(47)
 Capital Gains from Investments|603|1,320|383|842
  ||
 Total Earnings - All Entities|$ 6,613|$ 1,773|$ 4,286|$ 795
+
+*(1) 含 Fruit of the Loom 自 2002 年 4 月 30 日、Garan 自 2002 年 9 月 4 日起的业绩。*
+
+*(2) 含 Johns Manville 自 2001 年 2 月 27 日、MiTek 自 2001 年 7 月 31 日起的业绩。*
+
+*(3) 自 2001 年 1 月 8 日收购之日起计算。*
 
 以下是2002年我们非保险事业相关的重点摘要：
 
@@ -361,8 +373,6 @@ NetJets的客户名单证明了我们能够提供给大企业的种种好处。�
 # 股票投资
 
 下表是伯克希尔2002年市价超过5亿美元以上的股票投资。
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 Shares|Company|Cost\* 12/31/02 (dollars in millions)|Market 12/31/02 (dollars in millions)
 ---:|:---|---:|---:
@@ -552,3 +562,5 @@ GEICO公司会再度派出各地区最优秀的业务员，在会场设立摊位
 沃伦·巴菲特
 
 董事会主席
+
+2003 年 2 月 21 日

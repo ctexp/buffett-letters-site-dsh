@@ -10,8 +10,6 @@
 最后更新时间: "2020-02-22"
 ---
 
----
-
 **Berkshire's Corporate Performance vs. the S&P 500**
 
 Year|Annual Percentage Change in Per-Share Market Value of Berkshire|Annual Percentage Change in S&P 500 with Dividends Included

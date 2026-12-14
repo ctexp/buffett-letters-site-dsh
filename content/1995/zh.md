@@ -28,8 +28,6 @@
 
 多年来，我们的看法一直与伍迪一致，在努力增加我们非凡企业的投资比例的同时，也试着买下一些同样优秀企业的全部所有权，下表充分显示了我们在(经营和投资)两方面的进展，表中列出每十年间，伯克希尔每股所拥有的股票价值(部分持股)，以及除投资外所有经营活动的每股经营收益(扣除利息与费用但未扣除所得税与购买法会计调整数)，换言之，第二列所代表的是在扣除投资所得的股利、利息收入与资本利得之后的经营收益(全资控股部分)，至于购买法会计调整数不列入的原因，在以前的年报中，我们已经花了相当的篇幅解释过了，在这个地方我们就不再重复了，当然如果你有被虐待的倾向的话，我们也不介意再复述一次。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Year|Marketable Securities Per Share|Pre-tax Earnings Per Share Excluding All Income from Investments
 :---|---:|---:
 1965|$ 4|$ 4.08
@@ -144,8 +142,6 @@ R.C.Willey有一段相当精彩的故事，1954年当Bill从其岳父手中接�
 
 如下表所示，伯克希尔的保险业务大获全胜，表中的浮存金，是将所有的损失准备、损失费用调整准备与未赚取保费加总后，再扣除应付佣金、预付并购成本及相关再保递延费用。相对于我们的保费收入总额，我们的浮存金规模算是相当大的，浮存金的成本由所发生的承保损失或收益而定，像最近三年由于我们有承保利润，所以我们的资金成本就是负的，此时我们的保险业务收益等于由浮存金的收益再加上承保利润。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Year|Underwriting Loss (1) (In $ Millions)|Average Float (2) (In $ Millions)|Approximate Cost of Funds (Ratio of 1 to 2)|Yearend Yield on Long-Term Govt. Bonds
 ---|---:|---:|---:|---:
 1967|profit|$ 17.3|less than zero|5.50%
@@ -212,8 +208,6 @@ Year|Underwriting Loss (1) (In $ Millions)|Average Float (2) (In $ Millions)|App
 
 下表显示伯克希尔报告收益的主要来源，在这张表中收购的溢价从具体公司分离出来，单独加总列示，之所以这样做是为了让旗下各事业的收益状况，不因我们的投资而有所影响，过去我一再地强调我们认为这样的表达方式，较之GAAP要求以个别企业基础做调整，不管是对投资者或是管理者来说，更有帮助。当然，最后损益加总的数字仍然会与经会计师查核的数字一致。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 ||Pre-Tax Earnings|Pre-Tax Earnings|Berkshire's Share of Net Earnings (after taxes and minority interests)|Berkshire's Share of Net Earnings (after taxes and minority interests)
 ---|---:|---:|---:|---:
 (in millions)|1995|1994|1995|1994
@@ -269,8 +263,6 @@ Total Earnings - All Entities|$ 1,008.8|$ 662.2|$ 725.2|$ 494.8
 
 下表是我们市值超过六亿美元以上的普通股投资。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Shares|Company|Cost 12/31/95 (dollars in millions)|Market 12/31/95 (dollars in millions)
 ---:|:---|---:|---:
 49,456,900|American Express Company|$ 1,392.7|$ 2,046.3
@@ -298,8 +290,6 @@ Shares|Company|Cost 12/31/95 (dollars in millions)|Market 12/31/95 (dollars in m
 # 可转换优先股
 
 大家可能都还记得，伯克希尔在1987年到1991年通过与公司私下协议的方式，取得五种可转换优先股，现在的时机很适合来谈谈它们现在的状况，以下是一些主要摘要：
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 Company|Dividend Rate|Year of Purchase|Cost (dollars in millions)|Value (dollars in millions)
 :---|---:|---:|---:|---:

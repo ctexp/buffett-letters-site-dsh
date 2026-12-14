@@ -10,8 +10,6 @@
 最后更新时间: "1983-03-03"
 ---
 
----
-
 # BERKSHIRE HATHAWAY INC.
 
 **To the Stockholders of Berkshire Hathaway Inc.:**

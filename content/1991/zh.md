@@ -12,6 +12,8 @@
 最后更新时间: "2026-12-14"
 ---
 
+**伯克希尔·哈撒韦公司**
+
 致伯克希尔·哈撒韦公司股东：
 
 本公司1991年的账面价值增长了21亿美元，或增长了39.6%。自现任管理层接手的27年以来，每股账面价值由当初的19美元成长到目前的6437美元，年复合成长率约为23.7%。
@@ -39,8 +41,6 @@
 下表显示伯克希尔报告收益的主要来源，在这张表中商誉的摊销数与购买法会计调整数会从个别被投资公司分离出来，单独加总列示，之所以这样做是为了让旗下各事业的收益状况，不因我们的投资而有所影响，过去我一再地强调我们认为这样的表达方式，较之一般公认会计原则要求以个别企业基础做调整，不管是对投资者或是管理者来说，更有帮助，当然最后损益加总的数字仍然会与经会计师查核的数字一致。
 
 年报中还有企业个别部门的信息，依照一般公认会计原则所编写的格式，另外从今年开始我们将不再像过去那样详细叙述非保险业的营运，因为我们旗下事业组织日益庞大，且以后还会继续增长，所以实在是没有必要每年都重复讨论相同的事情。
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 ||Pre-Tax Earnings|Pre-Tax Earnings|Berkshire's Share of Net Earnings (after taxes and minority interests)|Berkshire's Share of Net Earnings (after taxes and minority interests)
 ---|---:|---:|---:|---:
@@ -84,8 +84,6 @@ Total Earnings - all entities|$ 592,986|$ 516,466|$ 439,908|$ 394,093
 另外有二项我没有意料到的结果，也影响到我们1991年的透视收益。首先，我们在富国银行的利益大概仅维持损益两平(所收到的股利收入被其累积亏损所抵消)，去年我说富国银行取得这样结果的可能性很低，但也不是全无可能。第二，我们的保险业务的收益虽然算是不错，但明显下降了。
 
 各位可以从下表看出我们是如何计算透视收益的，不过我还是要提醒各位这些数字有点粗糙，(被投资公司所分配的股利收入已经包含在保险业务的净投资收益项下)。
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 Berkshire's Major Investees|Berkshire's Approximate Ownership at Yearend|Berkshire's Approximate Ownership at Yearend|Berkshire's Share of Undistributed Operating Earnings|Berkshire's Share of Undistributed Operating Earnings
 ---|---:|---:|---:|---:
@@ -155,8 +153,6 @@ Total look-through earnings of Berkshire|||$ 516|$ 602
 
 若是精研认识论差异的股东应该会觉得加州对于零食与非零食的分类感到相当有兴趣。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Taxable "Snack" Foods|Non-Taxable "Non-Snack" Foods
 ---|---
 Ritz Crackers|Soda Crackers
@@ -209,8 +205,6 @@ Milky Way Candy Bar|Milky Way Ice Cream Bar
 
 下表是财产意外险业的最新的几项关键数据：
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 ||Yearly Change in Premiums Written (%)|Combined Ratio After Policyholder Dividends|Yearly Change in Incurred Losses (%)|Inflation Rate Measured by GDP Deflator (%)
 ---|---|---|---|---
 1981|3.8|106.0|6.5|10.0
@@ -236,8 +230,6 @@ Milky Way Candy Bar|Milky Way Ice Cream Bar
 浮存金，我们靠保险业务所取得的大量资金，系指将所有的损失准备金、损失费用调整准备金与未赚取保费加总后，再扣除应付代理商佣金、预付并购成本及相关再保递延费用，浮存金的成本则是以我们所发生的承保损失来衡量。
 
 下表是我们在1967年进入保险业后，浮存金的成本统计。
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 Year|Underwriting Loss (1) (In $ Millions)|Average Float (2) (In $ Millions)|Approximate Cost of Funds (Ratio of 1 to 2)|Yearend Yield on Long-Term Govt. Bonds
 ---|---:|---:|---:|---:
@@ -285,8 +277,6 @@ Year|Underwriting Loss (1) (In $ Millions)|Average Float (2) (In $ Millions)|App
 
 下表是我们超过一亿美元以上的普通股投资，一部分的投资系由伯克希尔拥有不到100%的子公司所持有。
 
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
-
 Shares|Company|Cost 12/31/91 (000s omitted)|Market 12/31/91 (000s omitted)
 ---:|:---|---:|---:
 3,000,000|Capital Cities/ABC, Inc.|$ 517,500|$ 1,300,500
@@ -323,8 +313,6 @@ Shares|Company|Cost 12/31/91 (000s omitted)|Market 12/31/91 (000s omitted)
 # 固定收益证券
 
 1991年我们在固定收益证券这方面的投资有很大的变动，如同先前曾提到的我们的吉列可转换优先股到期，迫使我们转换为普通股；另外我们清仓了RJR Nabisco的债券，因为它在被转换后赎回；我们也买进了美国运通与第一帝国(一家布法罗的银行控股公司)的固定收益证券；我们还在1990年底买进了一些ACF工业的债券，以下是截至年底我们持有的主要部位：
-
-> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。
 
 Issuer|Cost of Preferreds and Amortized Value of Bonds (000s omitted)|Market (000s omitted)
 ---|---|---

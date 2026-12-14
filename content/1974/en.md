@@ -10,8 +10,6 @@
 最后更新时间: "1975-03-31"
 ---
 
----
-
 To the Stockholders of Berkshire Hathaway Inc.:
 
 Operating results for 1974 overall were unsatisfactory due to the poor performance of our insurance business. In last year’s annual report some decline in profitability was predicted but the extent of this decline, which accelerated during the year, was a surprise. Operating earnings for 1974 were $8,383,576, or $8.56 per share, for a return on beginning shareholders’ equity of 10.3%. This is the lowest return on equity realized since 1970. Our textile division and our bank both performed very well, turning in improved results against the already good figures of 1973. However, insurance underwriting, which has been mentioned in the last several annual reports as running at levels of unsustainable profitability, turned dramatically worse as the year progressed.

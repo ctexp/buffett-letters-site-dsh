@@ -36,6 +36,8 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
+OVERLAY_PATH = Path(__file__).resolve().parent / "translations" / "overlay.json"
+
 CJK = re.compile(r"[\u4e00-\u9fff]")
 ASCII_WORD = re.compile(r"[A-Za-z]{2,}")
 FRONT_KEYS = {
@@ -77,12 +79,64 @@ def has_en(text: str) -> bool:
     return bool(ASCII_WORD.search(text))
 
 
+# The corpus carries a few malformed or Word-exported HTML fragments.
+CENTER_STARS = re.compile(r'^<p\s+align="?center"?>\s*([*\-—·]\s*){3,}</p>$', re.I)
+HTML_FIXES = [
+    ("</be>", "</b>"),
+    ("</br>", "<br>"),
+    ("</BR>", "<br>"),
+    ("&emsp;", "\u2003"),
+    ("&nbsp;", " "),
+]
+
+
 def clean(text: str) -> str:
     text = text.replace("\xa0", " ").replace("\u200b", "")
-    text = text.replace("</br>", "<br>").replace("</BR>", "<br>")
-    text = text.replace("&emsp;", "\u2003").replace("&nbsp;", " ")
+    for old, new in HTML_FIXES:
+        text = text.replace(old, new)
     text = re.sub(r"[ \t]+\n", "\n", text)
     return text.strip()
+
+
+def is_center_stars(text: str) -> bool:
+    return bool(CENTER_STARS.match(text.strip()))
+
+
+DUAL_HEADING = re.compile(
+    r"^(?P<en>\**\s*(?:To the (?:Stockholders|Shareholders) of Berkshire Hathaway Inc\.|"
+    r"(?:Balance Sheet|Earnings Statement)[^*:\n]*?)\s*[:：]?\s*\**)\s*(?P<zh>致伯克希尔.*|.*[\u4e00-\u9fff].*)$"
+)
+
+
+def split_dual_heading(block: str) -> tuple[str, str]:
+    """Split a single line that glues an English heading to its translation.
+
+    Example::
+
+        To the Shareholders of Berkshire Hathaway Inc.: 致伯克希尔·哈撒韦公司股东：
+
+    Guard rails matter here: a Chinese sentence that merely *starts* with a
+    proper noun (``BNSF每年仅仅维持…``) must never be cut into ``BNSF`` + rest, so
+    the block has to look like a heading and the two halves have to be visibly
+    separated.
+    """
+    text = block.strip()
+    if not text or not has_cjk(text) or not has_en(text):
+        return "", ""
+    if not (text.startswith("#") or text.startswith("**")):
+        return "", ""
+
+    first_cjk = next((i for i, ch in enumerate(text) if CJK.match(ch)), None)
+    if first_cjk is None or first_cjk == 0:
+        return "", ""
+    left, right = text[:first_cjk].rstrip(), text[first_cjk:].strip()
+    # Require a real boundary: whitespace, or a closing emphasis/closing colon.
+    boundary = text[first_cjk - 1]
+    if boundary not in " \t*：:":
+        return "", ""
+    if len(left.split()) < 2 or not right:
+        return "", ""
+    return left, right
 
 
 def split_mixed_block(block: str) -> tuple[str, str]:
@@ -231,6 +285,8 @@ def classify(block: str) -> str:
         return "empty"
     if text == "---" or re.fullmatch(r"[-*_]{3,}", text):
         return "rule"
+    if is_center_stars(text):
+        return "rule"
     if is_table_block(text):
         return "table"
     if text.startswith("|"):
@@ -342,6 +398,24 @@ def split_footnotes(body: str) -> tuple[str, list[tuple[str, str]], list[tuple[s
 # --------------------------------------------------------------------- pairing
 
 
+def load_overlay() -> dict[str, str]:
+    """Translations for paragraphs the knowledge base left untranslated.
+
+    The overlay is keyed by the exact English paragraph text, so it only fills a
+    gap and can never overwrite a translation that already exists.
+    """
+    if not OVERLAY_PATH.exists():
+        return {}
+    try:
+        raw = json.loads(OVERLAY_PATH.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return {}
+    return {k: v for k, v in raw.items() if isinstance(v, str) and v.strip()}
+
+
+OVERLAY = load_overlay()
+
+
 def parse_letter(path: Path) -> Letter:
     year = parse_year(path)
     raw = path.read_text(encoding="utf-8")
@@ -390,16 +464,14 @@ def parse_letter(path: Path) -> Letter:
             )
             continue
 
+        if has_cjk(block) and has_en(block):
+            en_h, zh_h = split_dual_heading(block)
+            if en_h and zh_h:
+                letter.segments.append(Segment(kind="para", en=en_h, zh=zh_h))
+                continue
+
         if has_cjk(block) and not has_en(block):
-            target = None
-            for seg in reversed(letter.segments):
-                if seg.kind in {"heading", "rule", "table"}:
-                    break
-                if seg.zh:
-                    continue
-                if seg.en:
-                    target = seg
-                    break
+            target = find_pair_target(letter.segments)
             if target is not None:
                 target.zh = block
             else:
@@ -408,15 +480,7 @@ def parse_letter(path: Path) -> Letter:
 
         if has_cjk(block):
             # Chinese-dominant with embedded English proper nouns.
-            target = None
-            for seg in reversed(letter.segments):
-                if seg.kind in {"heading", "rule", "table"}:
-                    break
-                if seg.zh:
-                    continue
-                if seg.en:
-                    target = seg
-                    break
+            target = find_pair_target(letter.segments)
             if target is not None:
                 target.zh = block
             else:
@@ -424,6 +488,17 @@ def parse_letter(path: Path) -> Letter:
             continue
 
         letter.segments.append(Segment(kind=kinds_for_en(kind), en=block))
+
+    if OVERLAY:
+        applied = 0
+        for seg in letter.segments:
+            if seg.en and not seg.zh:
+                fill = OVERLAY.get(seg.en.strip())
+                if fill:
+                    seg.zh = fill
+                    applied += 1
+        if applied:
+            letter.warnings.append(f"overlay:{applied}")
 
     letter.segments = drop_body_notes(letter.segments, letter.notes)
     letter.segments = repair_greetings(letter.segments)
@@ -494,6 +569,25 @@ def repair_greetings(segments: list[Segment]) -> list[Segment]:
     return out
 
 
+def find_pair_target(segments: list[Segment]) -> Segment | None:
+    """Nearest preceding English paragraph still missing its Chinese twin.
+
+    Section rules are crossed on purpose: the corpus occasionally places the
+    ``---`` divider *between* an English paragraph and its translation, and
+    breaking there would leave the translation stranded.
+    """
+    for seg in reversed(segments):
+        if seg.kind in {"heading", "table"}:
+            return None
+        if seg.kind == "rule":
+            continue
+        if seg.zh:
+            continue
+        if seg.en:
+            return seg
+    return None
+
+
 def kinds_for_en(kind: str) -> str:
     return {"list": "list", "quote": "quote"}.get(kind, "para")
 
@@ -506,22 +600,22 @@ def kinds_for_zh(kind: str) -> str:
 
 
 def render(letter: Letter, lang: str) -> str:
+    # A leading rule would render as a stray horizontal line under the title.
+    segs = list(letter.segments)
+    while segs and segs[0].kind == "rule" and not (segs[0].en or segs[0].zh):
+        segs.pop(0)
+
     out: list[str] = []
-    for seg in letter.segments:
+    for seg in segs:
         text = seg.en if lang == "en" else seg.zh
         if seg.kind == "rule":
             if lang == "en":
                 out.append("---")
             continue
         if seg.kind == "table":
-            if lang == "en":
-                out.append(seg.en)
-            else:
-                # Keep the schedule visible on the Chinese side too: the numbers
-                # are language-neutral and the translator left them in English.
-                out.append(
-                    "> 本表为原信财务表格，保留英文原样（数字与科目名称未翻译）。\n\n" + seg.en
-                )
+            # Schedules appear on both sides: numbers and line items are left
+            # verbatim, and the reading page flags this once per letter.
+            out.append(seg.en)
             continue
         if not text:
             continue
