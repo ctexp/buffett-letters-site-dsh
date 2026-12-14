@@ -28,9 +28,15 @@ fi
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
+SOURCE_DIR="${BERKSHIRE_SOURCE:-}"
+if [[ -z "$SOURCE_DIR" ]]; then
+  echo "请先设置 BERKSHIRE_SOURCE，指向本地 Berkshire_Hathaway_Letters 源目录。" >&2
+  exit 2
+fi
+
 echo "==> rebuilding content and dist"
 python3 scripts/build_letters.py \
-  --src "${BERKSHIRE_SOURCE:-/Users/cliu3/00-GrowthPlan/2 - KnowledgeDB/Yestoday-main/Warren_Buffett/Berkshire_Hathaway_Letters}" \
+  --src "$SOURCE_DIR" \
   --out .
 python3 scripts/build_site.py
 
