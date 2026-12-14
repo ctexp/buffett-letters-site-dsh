@@ -18,22 +18,6 @@
 
   var state = { letters: [], byYear: {}, decade: 'all', status: 'all', query: '' };
 
-  /* Programmatic scrolls (heading jumps, deep links) move both panes at once.
-   * Without this guard each pane's scroll event would re-align the other and
-   * the two would fight, landing somewhere neither was asked to go. */
-  var syncSuppress = 0;
-
-  function withoutSync(fn) {
-    syncSuppress += 1;
-    try {
-      fn();
-    } finally {
-      requestAnimationFrame(function () {
-        requestAnimationFrame(function () { syncSuppress = Math.max(0, syncSuppress - 1); });
-      });
-    }
-  }
-
   /* ------------------------------------------------------------- utilities */
 
   function $(sel, root) { return (root || document).querySelector(sel); }
@@ -379,15 +363,18 @@
         wireNeighbours(year);
       })
       .catch(function (err) {
-        var pane = $('#pane-en');
-        if (pane) pane.innerHTML = '<p>无法加载 ' + year + ' 年信件：' + escapeHtml(err.message) + '</p>';
+        var host = $('#bilingual');
+        if (host) {
+          host.innerHTML = '<p class="empty-state">无法加载 ' + year + ' 年信件：' +
+            escapeHtml(err.message) + '</p>';
+        }
       });
   }
 
   function renderLetter(letter, focusSeg) {
     var meta = letter.meta || {};
     var year = letter.year;
-    var title = meta.title || (year + ' Letter to Berkshire Shareholders');
+    var title = meta.title || (year + ' Letter to Berkshire Hathaway Shareholders');
 
     document.title = year + ' · ' + title + ' · 巴菲特致股东信资料库';
     var tEl = $('#reader-title'); if (tEl) tEl.textContent = title;
@@ -395,70 +382,89 @@
 
     var hasZh = letter.segments.some(function (s) { return s.zh; });
     var hasEn = letter.segments.some(function (s) { return s.en; });
-
     document.body.dataset.mode = hasEn && hasZh ? 'both' : (hasEn ? 'en' : 'zh');
 
     renderMeta(letter);
 
-    var enHtml = [];
-    var zhHtml = [];
+    /* Layout: one scroll container, two columns, one grid ROW per paired
+     * segment. Because the English and Chinese halves of a paragraph live in
+     * the same row, they always start on the same baseline -- independent
+     * pane scrolling could never guarantee that, since the two languages
+     * differ in height for the same paragraph. */
+    var rows = [];
     var headings = [];
     var anchorIdx = 0;
 
     letter.segments.forEach(function (seg, i) {
       if (seg.kind === 'rule') {
-        enHtml.push('<hr data-seg="' + i + '">');
+        rows.push('<div class="row row-rule" data-seg="' + i + '"><div class="cell cell-en"><hr></div><div class="cell cell-zh"><hr></div></div>');
         return;
       }
+
       if (seg.kind === 'table') {
-        var tableMd = seg.en || '';
-        var rendered = renderMarkdown(tableMd);
-        enHtml.push('<div data-seg="' + i + '">' + rendered + '</div>');
-        zhHtml.push('<div data-seg="' + i + '">' + rendered + '</div>');
+        var rendered = renderMarkdown(seg.en || '');
+        rows.push(
+          '<div class="row row-table" data-seg="' + i + '">' +
+            '<div class="cell cell-en">' + rendered + '</div>' +
+            '<div class="cell cell-zh">' + rendered + '</div>' +
+          '</div>'
+        );
         return;
       }
+
       if (seg.kind === 'heading') {
-        var raw = (seg.en || seg.zh || '').replace(/^#+\s*/, '').trim();
-        var level = ((seg.en || seg.zh || '').match(/^#+/) || ['#'])[0].length;
+        var source = seg.en || seg.zh || '';
+        var raw = source.replace(/^#+\s*/, '').trim();
+        var level = (source.match(/^#+/) || ['#'])[0].length;
         var lvl = Math.min(Math.max(level, 2), 3);
-        if (raw) {
-          var ids = 'h-' + year + '-' + anchorIdx;
-          anchorIdx += 1;
-          headings.push({ id: ids, text: raw, level: lvl });
-          enHtml.push('<h' + lvl + ' id="' + ids + '" data-seg="' + i + '">' + escapeHtml(raw) + '</h' + lvl + '>');
-          zhHtml.push('<h' + lvl + ' id="' + ids + '-zh" data-seg="' + i + '">' + escapeHtml(raw) + '</h' + lvl + '>');
-        }
+        if (!raw) return;
+        var id = 'h-' + year + '-' + anchorIdx;
+        anchorIdx += 1;
+        headings.push({ id: id, text: raw, level: lvl });
+        rows.push(
+          '<div class="row row-heading" data-seg="' + i + '" id="' + id + '">' +
+            '<h' + lvl + ' class="cell cell-en">' + escapeHtml(raw) + '</h' + lvl + '>' +
+            '<h' + lvl + ' class="cell cell-zh">' + escapeHtml(raw) + '</h' + lvl + '>' +
+          '</div>'
+        );
         return;
       }
-      // paragraph / list / quote
-      var enText = seg.en || '';
-      var zhText = seg.zh || '';
-      var enRendered = enText ? renderMarkdown(enText) : '';
-      var zhRendered = zhText ? renderMarkdown(zhText) : '';
-      enHtml.push('<div class="seg" data-seg="' + i + '">' + (enRendered || '<span class="gap"></span>') + '</div>');
-      zhHtml.push('<div class="seg" data-seg="' + i + '">' + (zhRendered || '<span class="gap"></span>') + '</div>');
+
+      var enRendered = seg.en ? renderMarkdown(seg.en) : '';
+      var zhRendered = seg.zh ? renderMarkdown(seg.zh) : '';
+      if (!enRendered && !zhRendered) return;
+      rows.push(
+        '<div class="row" data-seg="' + i + '">' +
+          '<div class="cell cell-en">' + (enRendered || '') + '</div>' +
+          '<div class="cell cell-zh">' + (zhRendered || '') + '</div>' +
+        '</div>'
+      );
     });
 
-    $('#pane-en').innerHTML = enHtml.join('\n');
-    $('#pane-zh').innerHTML = zhHtml.join('\n');
+    var bilingual = $('#bilingual');
+    bilingual.innerHTML = rows.join('\n');
+    bilingual.scrollTop = 0;
 
+    // Keep the language labels stuck to the top of the scroll container.
+    var labels = $('#column-labels');
+    if (labels) labels.dataset.mode = document.body.dataset.mode;
+
+    var hasTable = letter.segments.some(function (s) { return s.kind === 'table'; });
     if (!hasZh) {
       showNotice('这封信目前只有英文原文，中文译文待导入。');
     } else if (!hasEn) {
       showNotice('这封信目前只有中文译文，英文原文待导入。');
-    } else if (letter.segments.some(function (s) { return s.kind === 'table'; })) {
+    } else if (hasTable) {
       showNotice('提示：原信财务表格在两侧均保留英文原样，数字与科目名称未逐格翻译。');
     } else {
       showNotice('');
     }
 
-    renderFootnotes(letter);
+    appendFootnotes(letter);
     buildToc(headings);
-    setupSync();
     setupProgress();
+
     if (focusSeg && !isNaN(focusSeg)) {
-      // Offsets are not final until fonts and the hidden panes have laid out,
-      // so jump after the next frames instead of during the first paint.
       requestAnimationFrame(function () {
         requestAnimationFrame(function () {
           setTimeout(function () { jumpToSeg(focusSeg); }, 60);
@@ -506,14 +512,22 @@
     card.hidden = false;
   }
 
-  function renderFootnotes(letter) {
+  function appendFootnotes(letter) {
     var notes = letter.footnotes || [];
     if (!notes.length) return;
-    var html = ['<hr><h2>原信注释</h2>'];
+    var html = ['<div class="row row-rule"><div class="cell cell-en"><hr></div><div class="cell cell-zh"><hr></div></div>'];
+    html.push(
+      '<div class="row row-heading"><h2 class="cell cell-en">原信注释</h2><h2 class="cell cell-zh">原信注释</h2></div>'
+    );
     notes.forEach(function (fn) {
-      html.push('<div class="seg footnote">' + renderMarkdown(fn.text) + '</div>');
+      var rendered = renderMarkdown(fn.text);
+      html.push(
+        '<div class="row row-note"><div class="cell cell-en">' + rendered +
+        '</div><div class="cell cell-zh"></div></div>'
+      );
     });
-    $('#pane-en').insertAdjacentHTML('beforeend', html.join(''));
+    var bilingual = $('#bilingual');
+    if (bilingual) bilingual.insertAdjacentHTML('beforeend', html.join(''));
   }
 
   function buildToc(headings) {
@@ -541,128 +555,46 @@
     });
   }
 
-  /* Heading navigation must move both panes in one shot: a smooth scroll on one
-   * pane would be interrupted by the sync handler re-aligning it to the other,
-   * so the pair is repositioned directly and the sync lock is engaged. */
-  var syncLock = null;
-
-  function scrollPair(srcPane, srcNode, dstPane, dstNode, pad) {
-    pad = pad || 8;
-    withoutSync(function () {
-      var srcBox = srcPane.getBoundingClientRect();
-      var nodeBox = srcNode.getBoundingClientRect();
-      srcPane.scrollTop = Math.max(0, srcPane.scrollTop + (nodeBox.top - srcBox.top) - pad);
-      if (!dstPane || !dstNode) return;
-      var dstBox = dstPane.getBoundingClientRect();
-      var twinBox = dstNode.getBoundingClientRect();
-      dstPane.scrollTop = Math.max(0, dstPane.scrollTop + (twinBox.top - dstBox.top) - pad);
-    });
-  }
-
+  /* With one scroll container, "keeping the two languages together" is a layout
+   * property rather than something to synchronise: a heading jump is a single
+   * scroll of that container. */
   function scrollToHeading(id) {
-    var target = $('#pane-en').querySelector('[id="' + id + '"]') ||
-                 $('#pane-zh').querySelector('[id="' + id + '-zh"]');
-    if (!target) return;
-    var pane = target.closest('.pane-body');
-    var seg = target.dataset.seg;
-    if (!pane) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      return;
-    }
-    var other = panes().filter(function (p) { return p !== pane; })[0];
-    var twin = other && seg != null ? other.querySelector('[data-seg="' + seg + '"]') : null;
-    scrollPair(pane, target, other, twin, 8);
+    scrollToNode(document.getElementById(id));
   }
 
-  function panes() {
-    return [$('#pane-en'), $('#pane-zh')].filter(Boolean);
-  }
-
-  /* --------------------------------------------------- paired sync scrolling
-   * Segments in both panes share data-seg. Whichever pane the user drives, we
-   * find the segment at its top edge and align the twin segment in the other
-   * pane, preserving the sub-segment offset so long paragraphs leave in step.
-   */
-  function setupSync() {
-    var [a, b] = panes();
-    if (!a || !b) return;
-    var syncBox = $('#sync');
-    var lock = null;
-
-    function segList(pane) {
-      return Array.prototype.slice.call(pane.querySelectorAll('[data-seg]'));
-    }
-
-    function alignFrom(src, dst) {
-      if (syncSuppress > 0) return;
-      if (syncBox && !syncBox.checked) return;
-      if (lock && lock !== src) return;
-      lock = src;
-
-      var list = segList(src);
-      if (!list.length) { lock = null; return; }
-      var top = src.scrollTop;
-      var anchor = null;
-      for (var i = 0; i < list.length; i++) {
-        if (list[i].offsetTop - src.offsetTop >= top) { anchor = list[i]; break; }
-      }
-      if (!anchor) anchor = list[list.length - 1];
-      var idx = anchor.dataset.seg;
-      var twin = dst.querySelector('[data-seg="' + idx + '"]');
-      if (twin) {
-        var delta = top - (anchor.offsetTop - src.offsetTop);
-        var target = Math.max(0, twin.offsetTop - dst.offsetTop + delta);
-        dst.scrollTop = target;
-      }
-      requestAnimationFrame(function () { lock = null; });
-    }
-
-    var raf = { a: 0, b: 0 };
-    a.addEventListener('scroll', function () {
-      if (raf.a) return;
-      raf.a = requestAnimationFrame(function () { raf.a = 0; alignFrom(a, b); });
-    }, { passive: true });
-    b.addEventListener('scroll', function () {
-      if (raf.b) return;
-      raf.b = requestAnimationFrame(function () { raf.b = 0; alignFrom(b, a); });
-    }, { passive: true });
+  function scrollToNode(node, pad) {
+    var scroller = $('#bilingual');
+    if (!node || !scroller) return;
+    pad = pad == null ? 12 : pad;
+    var box = scroller.getBoundingClientRect();
+    var nodeBox = node.getBoundingClientRect();
+    var top = scroller.scrollTop + (nodeBox.top - box.top) - pad;
+    scroller.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
   }
 
   function setupProgress() {
     var bar = $('#progress');
-    if (!bar) return;
-    var barEl = el('div', 'progress-bar');
-    bar.appendChild(barEl);
-    var pane = $('#pane-en') || $('#pane-zh');
-    if (!pane) return;
+    var scroller = $('#bilingual');
+    if (!bar || !scroller) return;
+    var barEl = bar.querySelector('.progress-bar') || el('div', 'progress-bar');
+    if (!barEl.parentNode) bar.appendChild(barEl);
     function update() {
-      var max = pane.scrollHeight - pane.clientHeight;
-      var pct = max > 0 ? Math.min(100, (pane.scrollTop / max) * 100) : 0;
-      barEl.style.width = pct + '%';
+      var max = scroller.scrollHeight - scroller.clientHeight;
+      barEl.style.width = (max > 0 ? Math.min(100, (scroller.scrollTop / max) * 100) : 0) + '%';
     }
-    pane.addEventListener('scroll', update, { passive: true });
+    if (!scroller.dataset.progressBound) {
+      scroller.addEventListener('scroll', update, { passive: true });
+      scroller.dataset.progressBound = '1';
+    }
     update();
   }
 
   function jumpToSeg(seg) {
-    var targets = ['#pane-en', '#pane-zh'].map(function (sel) {
-      var pane = $(sel);
-      if (!pane) return null;
-      var node = pane.querySelector('[data-seg="' + seg + '"]');
-      if (!node) return null;
-      return { pane: pane, node: node };
-    }).filter(Boolean);
-    if (!targets.length) return;
-    withoutSync(function () {
-      targets.forEach(function (t) {
-        var paneBox = t.pane.getBoundingClientRect();
-        var nodeBox = t.node.getBoundingClientRect();
-        var top = Math.max(0, t.pane.scrollTop + (nodeBox.top - paneBox.top) - 80);
-        t.pane.scrollTop = top;
-      });
-    });
-    targets[0].node.classList.add('flash');
-    setTimeout(function () { targets[0].node.classList.remove('flash'); }, 1400);
+    var row = $('#bilingual').querySelector('[data-seg="' + seg + '"]');
+    if (!row) return;
+    scrollToNode(row, 12);
+    row.classList.add('flash');
+    setTimeout(function () { row.classList.remove('flash'); }, 1400);
   }
 
   function wireNeighbours(year) {
@@ -685,24 +617,15 @@
   }
 
   function bindReaderControls() {
-    // mode
     $$('.seg-btn').forEach(function (btn) {
       btn.addEventListener('click', function () {
         $$('.seg-btn').forEach(function (b) { b.classList.remove('seg-active'); });
         btn.classList.add('seg-active');
         document.body.dataset.mode = btn.dataset.mode;
         savePref('mode', btn.dataset.mode);
-        if (btn.dataset.mode !== 'both') {
-          var box = $('#sync');
-          if (box) box.disabled = true;
-        } else {
-          var box2 = $('#sync');
-          if (box2) box2.disabled = false;
-        }
       });
     });
 
-    // font size
     var size = parseFloat(localStorage.getItem('bl.fontSize') || '17');
     applyFont(size);
     var up = $('#font-up');
@@ -710,7 +633,6 @@
     if (up) up.addEventListener('click', function () { size = Math.min(24, size + 1); applyFont(size); });
     if (down) down.addEventListener('click', function () { size = Math.max(13, size - 1); applyFont(size); });
 
-    // toc toggle (mobile)
     var tocBtn = $('#toc-toggle');
     if (tocBtn) {
       tocBtn.addEventListener('click', function () {
@@ -719,15 +641,6 @@
         var open = toc.classList.toggle('is-open-mobile');
         tocBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
         if (window.innerWidth > 1080) toc.hidden = false;
-      });
-    }
-
-    // sync toggle persistence
-    var sync = $('#sync');
-    if (sync) {
-      sync.checked = localStorage.getItem('bl.sync') !== '0';
-      sync.addEventListener('change', function () {
-        localStorage.setItem('bl.sync', sync.checked ? '1' : '0');
       });
     }
   }
