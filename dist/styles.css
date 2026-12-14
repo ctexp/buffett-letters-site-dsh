@@ -492,6 +492,12 @@ a:hover { color: var(--gold-600); text-decoration: underline; }
 .row:last-child { border-bottom: 0; }
 .cell { padding: 15px 0 17px; min-width: 0; }
 
+/* Single-language modes: hide the other cell and let the survivor use the full
+ * column. Without this the two cells simply stack, which reads as a jumble of
+ * both languages. */
+body[data-mode="en"] .cell-zh,
+body[data-mode="zh"] .cell-en { display: none; }
+
 body[data-mode="en"] .row,
 body[data-mode="zh"] .row { grid-template-columns: 1fr; max-width: 72ch; }
 
@@ -785,6 +791,16 @@ body.reader-body .reader-nav-footer a { padding: 4px 0; font-size: 12.5px; }
   overflow-x: auto;
   white-space: nowrap;
 }
+/* Language-tagged schedule headers: each mode shows only its own half. */
+.th-en, .th-zh { display: block; }
+body[data-mode="en"] .th-zh { display: none; }
+body[data-mode="zh"] .th-en { display: none; }
+body[data-mode="both"] .th-zh {
+  margin-top: 2px;
+  font-weight: 400;
+  opacity: .82;
+}
+
 .cell thead th {
   background: var(--navy-800);
   color: #fff;

@@ -373,6 +373,36 @@
       });
   }
 
+  /* A schedule header in the corpus is often bilingual in one cell:
+   *   No. of Shares<br>股份数量
+   * Splitting it into language-tagged spans lets the single-language modes show
+   * only their own half instead of both.
+   */
+  var CJK_RE = /[\u4e00-\u9fff]/;
+  var LATIN_RE = /[A-Za-z]{2,}/;
+
+  function splitHeaderCell(inner) {
+    var parts = inner.split(/<br\s*\/?>/i)
+      .map(function (p) { return p.trim(); })
+      .filter(function (p) { return p; });
+    if (parts.length < 2) return inner;
+
+    var zh = [], en = [], other = [];
+    parts.forEach(function (p) {
+      var text = p.replace(/<[^>]+>/g, '');
+      if (CJK_RE.test(text) && !LATIN_RE.test(text)) zh.push(p);
+      else if (!CJK_RE.test(text) && LATIN_RE.test(text)) en.push(p);
+      else other.push(p);
+    });
+    if (!zh.length || !en.length) return inner;
+
+    var out = [];
+    if (en.length) out.push('<span class="th-en">' + en.join('<br>') + '</span>');
+    if (zh.length) out.push('<span class="th-zh">' + zh.join('<br>') + '</span>');
+    out.push(other.join(' '));
+    return out.join('');
+  }
+
   function renderLetter(letter, focusSeg) {
     var meta = letter.meta || {};
     var year = letter.year;
@@ -408,7 +438,10 @@
       }
 
       if (seg.kind === 'table') {
-        var rendered = renderMarkdown(seg.en || '');
+        var rendered = renderMarkdown(seg.en || '')
+          .replace(/<(t[hd])((?:\s[^>]*)?)>([\s\S]*?)<\/\1>/g, function (m, tag, attrs, inner) {
+            return '<' + tag + attrs + '>' + splitHeaderCell(inner) + '</' + tag + '>';
+          });
         rows.push(
           '<div class="row row-table" data-seg="' + i + '">' +
             '<div class="cell cell-en">' + rendered + '</div>' +
