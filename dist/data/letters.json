@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:52:56",
+  "generatedAt": "2026-12-14T10:59:41",
   "count": 60,
   "letters": [
     {
@@ -13,7 +13,7 @@
       "proofreader": "",
       "hasEnglish": true,
       "hasChinese": true,
-      "enChars": 2952,
+      "enChars": 2950,
       "zhChars": 1101,
       "hasTable": false,
       "headings": []
@@ -542,7 +542,7 @@
       "hasEnglish": true,
       "hasChinese": true,
       "enChars": 76231,
-      "zhChars": 25576,
+      "zhChars": 25575,
       "hasTable": true,
       "headings": [
         "Sources of Reported Earnings",
@@ -653,7 +653,7 @@
       "hasEnglish": true,
       "hasChinese": true,
       "enChars": 92920,
-      "zhChars": 32281,
+      "zhChars": 32280,
       "hasTable": true,
       "headings": [
         "Sources of Reported Earnings",
@@ -741,7 +741,7 @@
       "hasEnglish": true,
       "hasChinese": true,
       "enChars": 66858,
-      "zhChars": 24423,
+      "zhChars": 24417,
       "hasTable": true,
       "headings": [
         "Dexter Shoe",
@@ -883,7 +883,7 @@
       "hasEnglish": true,
       "hasChinese": true,
       "enChars": 67993,
-      "zhChars": 24809,
+      "zhChars": 24806,
       "hasTable": true,
       "headings": [
         "Taxes",
@@ -1247,7 +1247,7 @@
       "hasEnglish": true,
       "hasChinese": true,
       "enChars": 84344,
-      "zhChars": 32978,
+      "zhChars": 32977,
       "hasTable": true,
       "headings": [
         "BERKSHIRE HATHAWAY INC.",
@@ -1559,7 +1559,7 @@
       "hasEnglish": true,
       "hasChinese": true,
       "enChars": 41023,
-      "zhChars": 13968,
+      "zhChars": 13966,
       "hasTable": true,
       "headings": [
         "Charlie Munger - The Architect of Berkshire Hathaway",

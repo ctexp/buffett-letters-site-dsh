@@ -273,8 +273,11 @@
       var enSnip = snippet(h.row.en || '', q, 150);
       var zhSnip = snippet(h.row.zh || '', q, 90);
       var lang = h.inEn && h.inZh ? '中英' : (h.inEn ? '英文' : '中文');
+      var target = h.row.k === 'footnote'
+        ? './reader.html?year=' + h.row.y + '&note=' + h.row.f
+        : './reader.html?year=' + h.row.y + '&seg=' + h.row.i;
       html.push(
-        '<a class="hit" href="./reader.html?year=' + h.row.y + '&seg=' + h.row.i + '">' +
+        '<a class="hit" href="' + target + '">' +
           '<div class="hit-head">' +
             '<span class="hit-year">' + h.row.y + '</span>' +
             '<span class="hit-title">' + escapeHtml(meta.title || '') + '</span>' +
@@ -349,6 +352,7 @@
     var year = parseInt(params.get('year'), 10);
     if (!year) { window.location.replace('./index.html'); return; }
     var focusSeg = parseInt(params.get('seg'), 10);
+    var focusNote = parseInt(params.get('note'), 10);
 
     fetch(BASE + 'data/letters.json', { cache: 'default' })
       .then(function (r) { return r.json(); })
@@ -358,7 +362,7 @@
         return loadLetter(year);
       })
       .then(function (letter) {
-        renderLetter(letter, focusSeg);
+        renderLetter(letter, focusSeg, focusNote);
         bindReaderControls();
         wireNeighbours(year);
         if (localStorage.getItem('bl.focus') === '1') setFocus(true);
@@ -403,7 +407,7 @@
     return out.join('');
   }
 
-  function renderLetter(letter, focusSeg) {
+  function renderLetter(letter, focusSeg, focusNote) {
     var meta = letter.meta || {};
     var year = letter.year;
     var title = meta.title || (year + ' Letter to Berkshire Hathaway Shareholders');
@@ -452,18 +456,20 @@
       }
 
       if (seg.kind === 'heading') {
-        var source = seg.en || seg.zh || '';
-        var raw = source.replace(/^#+\s*/, '').trim();
-        var level = (source.match(/^#+/) || ['#'])[0].length;
+        var enSource = seg.en || seg.zh || '';
+        var zhSource = seg.zh || seg.en || '';
+        var enRaw = enSource.replace(/^#+\s*/, '').trim();
+        var zhRaw = zhSource.replace(/^#+\s*/, '').trim();
+        var level = (enSource.match(/^#+/) || zhSource.match(/^#+/) || ['#'])[0].length;
         var lvl = Math.min(Math.max(level, 2), 3);
-        if (!raw) return;
+        if (!enRaw && !zhRaw) return;
         var id = 'h-' + year + '-' + anchorIdx;
         anchorIdx += 1;
-        headings.push({ id: id, text: raw, level: lvl });
+        headings.push({ id: id, text: enRaw || zhRaw, level: lvl });
         rows.push(
           '<div class="row row-heading" data-seg="' + i + '" id="' + id + '">' +
-            '<h' + lvl + ' class="cell cell-en">' + escapeHtml(raw) + '</h' + lvl + '>' +
-            '<h' + lvl + ' class="cell cell-zh">' + escapeHtml(raw) + '</h' + lvl + '>' +
+            '<h' + lvl + ' class="cell cell-en">' + escapeHtml(enRaw) + '</h' + lvl + '>' +
+            '<h' + lvl + ' class="cell cell-zh">' + escapeHtml(zhRaw) + '</h' + lvl + '>' +
           '</div>'
         );
         return;
@@ -496,10 +502,13 @@
     buildToc(headings);
     setupProgress();
 
-    if (focusSeg && !isNaN(focusSeg)) {
+    if (!isNaN(focusSeg) || !isNaN(focusNote)) {
       requestAnimationFrame(function () {
         requestAnimationFrame(function () {
-          setTimeout(function () { jumpToSeg(focusSeg); }, 60);
+          setTimeout(function () {
+            if (!isNaN(focusNote)) jumpToNote(focusNote);
+            else jumpToSeg(focusSeg);
+          }, 60);
         });
       });
     }
@@ -553,10 +562,10 @@
     html.push(
       '<div class="row row-heading"><h2 class="cell cell-en">原信注释</h2><h2 class="cell cell-zh">原信注释</h2></div>'
     );
-    notes.forEach(function (fn) {
+    notes.forEach(function (fn, i) {
       var rendered = renderMarkdown(fn.text);
       html.push(
-        '<div class="row row-note"><div class="cell cell-en">' + rendered +
+        '<div class="row row-note" data-note="' + i + '"><div class="cell cell-en">' + rendered +
         '</div><div class="cell cell-zh"></div></div>'
       );
     });
@@ -632,6 +641,14 @@
 
   function jumpToSeg(seg) {
     var row = $('#bilingual').querySelector('[data-seg="' + seg + '"]');
+    if (!row) return;
+    scrollToNode(row, 12);
+    row.classList.add('flash');
+    setTimeout(function () { row.classList.remove('flash'); }, 1400);
+  }
+
+  function jumpToNote(note) {
+    var row = $('#bilingual').querySelector('[data-note="' + note + '"]');
     if (!row) return;
     scrollToNode(row, 12);
     row.classList.add('flash');

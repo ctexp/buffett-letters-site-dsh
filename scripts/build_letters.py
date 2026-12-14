@@ -38,6 +38,32 @@ from pathlib import Path
 
 OVERLAY_PATH = Path(__file__).resolve().parent / "translations" / "overlay.json"
 
+# Small, verified corrections for source-corpus typos. Keep these narrowly
+# scoped: they repair transcription/translation mistakes without rewriting the
+# translators' style.
+TEXT_REPLACEMENTS = {
+    "扔会低于零": "仍会低于零",
+    "偶像哪里学习": "偶像那里学习",
+    "卖的的GEICO": "卖的 GEICO",
+    "帐面账面价值": "帐面价值",
+    "具备长期经济效益的的公司": "具备长期经济效益的公司",
+    "美国钢铁的的固定资产": "美国钢铁的固定资产",
+    "有价证券所持有的的股票": "有价证券所持有的股票",
+    "新飞机的的分时所有权": "新飞机的分时所有权",
+    "每一年的的财务状况": "每一年的财务状况",
+    "遇到当江湖骗子": "遇到江湖骗子",
+    "融和了能力": "融合了能力",
+    "年复合增长率约为 24.7%。[": "年复合增长率约为 24.7%。[^1]",
+    "investedI by": "invested by",
+    "former Langshaw MIill": "former Langshaw Mill",
+}
+
+
+def apply_text_replacements(text: str) -> str:
+    for old, new in TEXT_REPLACEMENTS.items():
+        text = text.replace(old, new)
+    return text
+
 CJK = re.compile(r"[\u4e00-\u9fff]")
 ASCII_WORD = re.compile(r"[A-Za-z]{2,}")
 FRONT_KEYS = {
@@ -500,6 +526,12 @@ def parse_letter(path: Path) -> Letter:
         if applied:
             letter.warnings.append(f"overlay:{applied}")
 
+    for seg in letter.segments:
+        seg.en = apply_text_replacements(seg.en)
+        seg.zh = apply_text_replacements(seg.zh)
+    letter.footnotes = [(label, apply_text_replacements(text)) for label, text in letter.footnotes]
+    letter.notes = [(label, apply_text_replacements(text)) for label, text in letter.notes]
+
     letter.segments = drop_body_notes(letter.segments, letter.notes)
     letter.segments = repair_greetings(letter.segments)
     letter.segments = merge_orphan_chinese(letter.segments)
@@ -735,8 +767,6 @@ def build(src: Path, out: Path, only: list[int] | None = None) -> dict:
         year = rec["year"]
         data = json.loads((content_dir / str(year) / "letter.json").read_text(encoding="utf-8"))
         all_segments = list(data["segments"])
-        for fn in data.get("footnotes", []):
-            all_segments.append({"kind": "footnote", "en": fn["text"], "zh": ""})
         for i, seg in enumerate(all_segments):
             if seg["kind"] in {"rule"}:
                 continue
@@ -747,6 +777,17 @@ def build(src: Path, out: Path, only: list[int] | None = None) -> dict:
                     "k": seg["kind"],
                     "en": re.sub(r"\s+", " ", seg["en"] or "")[:1600],
                     "zh": re.sub(r"\s+", " ", seg["zh"] or "")[:1600],
+                }
+            )
+        for note_i, fn in enumerate(data.get("footnotes", [])):
+            search_rows.append(
+                {
+                    "y": year,
+                    "i": note_i,
+                    "f": note_i,
+                    "k": "footnote",
+                    "en": re.sub(r"\s+", " ", fn["text"] or "")[:1600],
+                    "zh": "",
                 }
             )
     (out / "data").mkdir(parents=True, exist_ok=True)
