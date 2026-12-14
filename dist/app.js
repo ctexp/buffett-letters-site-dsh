@@ -18,6 +18,22 @@
 
   var state = { letters: [], byYear: {}, decade: 'all', status: 'all', query: '' };
 
+  /* Programmatic scrolls (heading jumps, deep links) move both panes at once.
+   * Without this guard each pane's scroll event would re-align the other and
+   * the two would fight, landing somewhere neither was asked to go. */
+  var syncSuppress = 0;
+
+  function withoutSync(fn) {
+    syncSuppress += 1;
+    try {
+      fn();
+    } finally {
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () { syncSuppress = Math.max(0, syncSuppress - 1); });
+      });
+    }
+  }
+
   /* ------------------------------------------------------------- utilities */
 
   function $(sel, root) { return (root || document).querySelector(sel); }
@@ -440,7 +456,15 @@
     buildToc(headings);
     setupSync();
     setupProgress();
-    if (focusSeg && !isNaN(focusSeg)) jumpToSeg(focusSeg);
+    if (focusSeg && !isNaN(focusSeg)) {
+      // Offsets are not final until fonts and the hidden panes have laid out,
+      // so jump after the next frames instead of during the first paint.
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () {
+          setTimeout(function () { jumpToSeg(focusSeg); }, 60);
+        });
+      });
+    }
   }
 
   function showNotice(msg) {
@@ -524,13 +548,15 @@
 
   function scrollPair(srcPane, srcNode, dstPane, dstNode, pad) {
     pad = pad || 8;
-    var srcBox = srcPane.getBoundingClientRect();
-    var nodeBox = srcNode.getBoundingClientRect();
-    srcPane.scrollTop = Math.max(0, srcPane.scrollTop + (nodeBox.top - srcBox.top) - pad);
-    if (!dstPane || !dstNode) return;
-    var dstBox = dstPane.getBoundingClientRect();
-    var twinBox = dstNode.getBoundingClientRect();
-    dstPane.scrollTop = Math.max(0, dstPane.scrollTop + (twinBox.top - dstBox.top) - pad);
+    withoutSync(function () {
+      var srcBox = srcPane.getBoundingClientRect();
+      var nodeBox = srcNode.getBoundingClientRect();
+      srcPane.scrollTop = Math.max(0, srcPane.scrollTop + (nodeBox.top - srcBox.top) - pad);
+      if (!dstPane || !dstNode) return;
+      var dstBox = dstPane.getBoundingClientRect();
+      var twinBox = dstNode.getBoundingClientRect();
+      dstPane.scrollTop = Math.max(0, dstPane.scrollTop + (twinBox.top - dstBox.top) - pad);
+    });
   }
 
   function scrollToHeading(id) {
@@ -568,6 +594,7 @@
     }
 
     function alignFrom(src, dst) {
+      if (syncSuppress > 0) return;
       if (syncBox && !syncBox.checked) return;
       if (lock && lock !== src) return;
       lock = src;
@@ -626,11 +653,13 @@
       return { pane: pane, node: node };
     }).filter(Boolean);
     if (!targets.length) return;
-    targets.forEach(function (t) {
-      var paneBox = t.pane.getBoundingClientRect();
-      var nodeBox = t.node.getBoundingClientRect();
-      var top = Math.max(0, t.pane.scrollTop + (nodeBox.top - paneBox.top) - 80);
-      t.pane.scrollTop = top;
+    withoutSync(function () {
+      targets.forEach(function (t) {
+        var paneBox = t.pane.getBoundingClientRect();
+        var nodeBox = t.node.getBoundingClientRect();
+        var top = Math.max(0, t.pane.scrollTop + (nodeBox.top - paneBox.top) - 80);
+        t.pane.scrollTop = top;
+      });
     });
     targets[0].node.classList.add('flash');
     setTimeout(function () { targets[0].node.classList.remove('flash'); }, 1400);

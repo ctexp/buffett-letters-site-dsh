@@ -673,6 +673,17 @@ body[data-mode="zh"] .pane-en { display: none; }
 /* paragraph pairing anchors for sync scroll */
 .seg-anchor { display: block; height: 0; scroll-margin-top: 150px; }
 
+/* deep-link arrival highlight */
+.seg.flash {
+  animation: seg-flash 1.4s ease-out;
+  border-radius: 4px;
+  box-shadow: 0 0 0 8px transparent;
+}
+@keyframes seg-flash {
+  0%, 22% { background: var(--gold-100); box-shadow: 0 0 0 8px var(--gold-100); }
+  100% { background: transparent; box-shadow: 0 0 0 8px transparent; }
+}
+
 /* --------------------------------------------------------- reader notices */
 .notice {
   margin: 18px 0 0;
