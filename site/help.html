@@ -56,16 +56,24 @@
   <ul>
     <li><strong>年份索引</strong>：按年代（1960s–2020s）筛选，按收录状态筛选，或用下拉框直接跳转到指定年份。</li>
     <li><strong>搜索</strong>：支持年份、标题与正文关键词检索，中英文均可。正文搜索为段落级索引，命中后会同时给出英文原文与中文译文的对应片段。</li>
-    <li><strong>阅读模式</strong>：默认显示英文原文；需要核对译文时可切换「中文」或「双栏」。双栏下每一段的中英文固定排在同一行，天然逐段对齐，只需滚动一次。窄屏下每段改为「英文在上、译文在下」的堆叠排列。</li>
-    <li><strong>目录与字号</strong>：右上角「目录」列出本信全部章节，点击直达对应段落；A− / A+ 调整正文字号。阅读模式与字号都保存在本地，下次打开保持不变。</li>
+    <li><strong>阅读模式</strong>：默认显示英文原文；需要核对译文时可切换「中文」或「双栏」。双栏下每一段的中英文固定排在同一行，天然逐段对齐，只需滚动一次。宽度不足 900px 时每段改为「英文在上、译文在下」的堆叠排列。</li>
+    <li><strong>目录与来源</strong>：右上角「目录」和「来源」都是浮层面板，打开时不占用正文空间，点空白处或按 Esc 关闭。</li><li><strong>专注模式</strong>：点「专注」（或按 <code>f</code>）隐藏页头与底部导航，正文铺满整屏，鼠标移到右上角才会浮现工具栏；按 Esc 退出。</li><li><strong>字号</strong>：A− / A+ 调整正文字号。阅读模式、字号与专注模式都保存在本地，下次打开保持不变。</li>
   </ul>
 
-  <h2>五、表格与排版的说明</h2>
+  <h2>五、键盘快捷键</h2>
+  <ul>
+    <li><code>f</code> 专注模式开关　<code>t</code> 目录　<code>i</code> 来源信息</li>
+    <li><code>e</code> 英文　<code>c</code> 中文　<code>d</code> 双栏</li>
+    <li><code>+</code> / <code>-</code> 字号增减　<code>Esc</code> 关闭浮层或退出专注</li>
+    <li><code>空格</code> / <code>PageUp</code> / <code>PageDown</code> 翻页（正文获得焦点时）</li>
+  </ul>
+
+  <h2>六、表格与排版的说明</h2>
   <p>原信中的财务表格（例如各年度的收益来源表、伯克希尔与标普 500 的年度业绩对比表）在中文侧保留英文原样：数字与科目名称不做逐格翻译。这样既保证了数字准确性，也避免了专有名词在翻译中被改写。表格的处理方式记录在每封信的「来源与版本信息」卡片中。</p>
   <p>原信使用大量以点线引导的定宽表格。本站将这类表格统一还原为可横向滚动的标准表格，以便在窄屏上阅读。</p>
 
-  <h2>六、本地维护与发布</h2>
-  <p>本站是纯静态站点，本地项目是唯一的内容源。</p>
+  <h2>七、本地维护与发布</h2>
+  <p>本站是纯静态站点，本地项目是唯一的内容源。阅读页是整屏应用布局：页头与工具栏固定，正文区独占其余高度，页面本身不滚动，避免出现内外两层滚动条。</p>
   <pre><code># 1. 从本地对照稿重新生成 content/ 与 data/
 python3 scripts/build_letters.py \
   --src "/path/to/Berkshire_Hathaway_Letters" --out .
@@ -80,7 +88,7 @@ cd dist &amp;&amp; python3 -m http.server 8899
 git add -A &amp;&amp; git commit -m "update letters" &amp;&amp; git push</code></pre>
   <p>Cloudflare Pages 配置：Build command 留空，Output directory 填 <code>dist</code>，Root directory 填站点所在子目录（若仓库根目录即为站点则留空）。</p>
 
-  <h2>七、版权说明</h2>
+  <h2>八、版权说明</h2>
   <p>英文原文版权归 Berkshire Hathaway Inc. 所有；中文译文版权归各译者所有。本站仅作出处核验、检索与阅读之用，不提供任何投资建议，也不收录新闻、市场点评或第三方解读。</p>
 
 </main>

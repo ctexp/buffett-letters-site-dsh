@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>阅读 · 巴菲特致股东信资料库</title>
-<meta name="description" content="中英双栏对照阅读巴菲特致伯克希尔股东信。">
+<meta name="description" content="中英对照阅读巴菲特致伯克希尔股东信。">
 <link rel="stylesheet" href="./styles.css">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230b2545'/><text x='16' y='23' font-size='19' font-family='Georgia,serif' fill='%23c9a227' text-anchor='middle'>B</text></svg>">
 </head>
-<body data-page="reader" data-mode="en">
+<body data-page="reader" data-mode="en" class="reader-body">
 
 <header class="site-header reader-header">
   <div class="wrap header-inner">
@@ -23,15 +23,16 @@
       <a href="./index.html">年份索引</a>
       <a href="#" class="nav-prev" id="nav-prev" title="上一封">← 上一年</a>
       <a href="#" class="nav-next" id="nav-next" title="下一封">下一年 →</a>
+      <a href="./help.html">说明</a>
     </nav>
   </div>
 </header>
 
 <div class="reader-toolbar">
-  <div class="wrap toolbar-inner">
+  <div class="toolbar-inner">
     <div class="toolbar-left">
-      <h1 class="reader-title" id="reader-title">加载中…</h1>
       <span class="reader-year" id="reader-year"></span>
+      <h1 class="reader-title" id="reader-title">加载中…</h1>
     </div>
     <div class="toolbar-right">
       <div class="seg" role="group" aria-label="阅读模式">
@@ -43,40 +44,46 @@
         <button type="button" id="font-down" title="减小字号">A−</button>
         <button type="button" id="font-up" title="增大字号">A+</button>
       </div>
-      <button type="button" class="icon-btn" id="toc-toggle" aria-expanded="false" title="目录">目录</button>
+      <button type="button" class="icon-btn" id="toc-toggle" aria-expanded="false" aria-controls="toc" title="本信目录 (t)">目录</button>
+      <button type="button" class="icon-btn" id="meta-toggle" aria-expanded="false" aria-controls="meta-drawer" title="来源与版本信息 (i)">来源</button>
+      <button type="button" class="icon-btn" id="focus-toggle" aria-expanded="false" title="专注模式 (f)">专注</button>
     </div>
   </div>
-  <div class="progress" id="progress"></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
 </div>
 
-<div class="wrap reader-shell">
-  <aside class="toc" id="toc" hidden>
-    <h2>本信目录</h2>
+<div class="reader-stage">
+  <main class="bilingual-wrap" id="bilingual-wrap">
+    <div class="bilingual" id="bilingual" tabindex="0"></div>
+    <p class="notice" id="notice" hidden></p>
+  </main>
+
+  <aside class="drawer drawer-right" id="toc" hidden aria-label="本信目录">
+    <div class="drawer-head">
+      <h2>本信目录</h2>
+      <button type="button" class="drawer-close" data-close="toc" aria-label="关闭目录">×</button>
+    </div>
     <ol id="toc-list"></ol>
   </aside>
 
-  <div class="reader-main">
-    <div class="meta-card" id="meta-card" hidden></div>
-
-    <p class="notice" id="notice" hidden></p>
-
-    <div class="bilingual-wrap">
-      <div class="bilingual" id="bilingual" tabindex="0"></div>
+  <aside class="drawer drawer-right" id="meta-drawer" hidden aria-label="来源与版本信息">
+    <div class="drawer-head">
+      <h2>来源与版本信息</h2>
+      <button type="button" class="drawer-close" data-close="meta-drawer" aria-label="关闭来源信息">×</button>
     </div>
-  </div>
+    <div id="meta-card"></div>
+  </aside>
 </div>
 
-<div class="reader-nav-footer wrap">
+<button type="button" class="focus-exit" id="focus-exit" hidden title="退出专注模式 (Esc)">
+  <span aria-hidden="true">×</span> 退出专注
+</button>
+
+<div class="reader-nav-footer">
   <a href="#" id="foot-prev">← 上一年</a>
   <a href="./index.html">返回年份索引</a>
   <a href="#" id="foot-next">下一年 →</a>
 </div>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <p>本地资料库 · 纯静态站点 · <a href="./help.html">内容来源与版本说明</a></p>
-  </div>
-</footer>
 
 <script src="./assets/marked.min.js"></script>
 <script src="./app.js"></script>

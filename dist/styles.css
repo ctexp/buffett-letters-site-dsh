@@ -354,26 +354,55 @@ a:hover { color: var(--gold-600); text-decoration: underline; }
   font-size: 14px;
 }
 
-/* ----------------------------------------------------------------- reader */
-.reader-header { position: sticky; top: 0; }
+/* ----------------------------------------------------------------- reader
+ * The reader is a full-viewport application shell, not a scrolling document:
+ *
+ *   [ header ]            fixed, one row
+ *   [ toolbar ]           fixed, one row, carries a 2px progress rail
+ *   [ stage ]             the ONLY scroll container, fills the rest
+ *
+ * Previously the page itself scrolled as well as the text column, the metadata
+ * card occupied 177px above the text, and the TOC reserved a 232px column --
+ * together roughly a third of the viewport was unavailable for reading. The
+ * metadata and the TOC are now overlay drawers, so the text gets the full
+ * remaining height and no navigation chrome sits inside it.
+ */
+.reader-body {
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: var(--paper-alt);
+}
+
+.reader-header { flex: 0 0 auto; position: static; }
+
 .reader-toolbar {
+  flex: 0 0 auto;
   background: var(--paper);
   border-bottom: 1px solid var(--line);
-  position: sticky;
-  top: 64px;
+  position: relative;
   z-index: 40;
-  box-shadow: var(--shadow-sm);
 }
 .toolbar-inner {
-  display: flex; align-items: center; justify-content: space-between;
-  gap: 16px; min-height: 60px; flex-wrap: wrap;
-  padding-top: 8px; padding-bottom: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 52px;
+  padding: 0 24px;
+  max-width: 1280px;
+  margin: 0 auto;
 }
-.toolbar-left { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+.toolbar-left {
+  display: flex; align-items: baseline; gap: 9px;
+  min-width: 0; overflow: hidden;
+}
 .reader-title {
   margin: 0;
   font-family: var(--serif-zh);
-  font-size: 17px;
+  font-size: 15.5px;
   font-weight: 600;
   color: var(--navy-800);
   white-space: nowrap;
@@ -381,11 +410,12 @@ a:hover { color: var(--gold-600); text-decoration: underline; }
   text-overflow: ellipsis;
 }
 .reader-year {
-  font: 650 13px/1 var(--serif-en);
+  font: 650 12.5px/1 var(--serif-en);
   color: var(--gold-600);
   font-variant-numeric: tabular-nums;
+  flex: 0 0 auto;
 }
-.toolbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.toolbar-right { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; }
 
 .seg {
   display: inline-flex;
@@ -399,7 +429,7 @@ a:hover { color: var(--gold-600); text-decoration: underline; }
   color: var(--ink-600);
   font-size: 12.5px;
   font-family: inherit;
-  padding: 7px 13px;
+  padding: 6px 12px;
   cursor: pointer;
   border-right: 1px solid var(--line);
 }
@@ -407,16 +437,10 @@ a:hover { color: var(--gold-600); text-decoration: underline; }
 .seg-btn:hover { background: var(--navy-100); }
 .seg-btn.seg-active { background: var(--navy-800); color: #fff; }
 
-.toggle {
-  display: inline-flex; align-items: center; gap: 6px;
-  font-size: 12.5px; color: var(--ink-600); cursor: pointer; user-select: none;
-}
-.toggle input { accent-color: var(--navy-700); margin: 0; }
-
 .fontsize { display: inline-flex; gap: 4px; }
 .fontsize button, .icon-btn {
-  height: 32px;
-  min-width: 34px;
+  height: 31px;
+  min-width: 33px;
   padding: 0 9px;
   border: 1px solid var(--line);
   border-radius: 7px;
@@ -429,59 +453,230 @@ a:hover { color: var(--gold-600); text-decoration: underline; }
 .fontsize button:hover, .icon-btn:hover { background: var(--navy-100); border-color: #c6d5e6; }
 .icon-btn[aria-expanded="true"] { background: var(--navy-800); color: #fff; border-color: var(--navy-800); }
 
-.progress { height: 2px; background: transparent; }
-.progress-bar { height: 2px; width: 0; background: var(--gold-500); transition: width .1s linear; }
+.progress { height: 2px; background: #eef2f7; position: relative; }
+.progress-bar { height: 2px; width: 0; background: var(--gold-500); }
 
-.reader-shell { display: flex; gap: 26px; align-items: flex-start; padding-top: 26px; }
-.reader-main { flex: 1 1 auto; min-width: 0; }
-
-.toc {
-  flex: 0 0 232px;
-  position: sticky;
-  top: 136px;
-  max-height: calc(100vh - 160px);
-  overflow-y: auto;
+/* ------------------------------------------------------------------ stage */
+.reader-stage {
+  flex: 1 1 auto;
+  min-height: 0;
+  position: relative;
   background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 14px 12px;
-  box-shadow: var(--shadow-sm);
 }
-.toc h2 {
-  margin: 0 0 10px;
-  font-size: 11.5px;
-  letter-spacing: .07em;
+
+.bilingual-wrap {
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.bilingual {
+  height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 clamp(18px, 5vw, 76px);
+  font-size: var(--reading-size);
+  line-height: 1.82;
+  scroll-behavior: auto;
+}
+.bilingual:focus-visible { outline: 2px solid var(--navy-600); outline-offset: -2px; }
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 clamp(20px, 3vw, 52px);
+  max-width: 1180px;
+  margin: 0 auto;
+  border-bottom: 1px solid var(--line-soft);
+}
+.row:last-child { border-bottom: 0; }
+.cell { padding: 15px 0 17px; min-width: 0; }
+
+body[data-mode="en"] .row,
+body[data-mode="zh"] .row { grid-template-columns: 1fr; max-width: 72ch; }
+
+.cell-en {
+  font-family: var(--serif-en);
+  color: #1d2733;
+  hyphens: auto;
+}
+.cell-zh {
+  font-family: var(--serif-zh);
+  color: #1f2933;
+  letter-spacing: .01em;
+  text-align: justify;
+}
+
+/* Double column: a hairline separates the pair without boxing them in. */
+body[data-mode="both"] .cell + .cell {
+  border-left: 1px solid var(--line-soft);
+  padding-left: clamp(20px, 3vw, 52px);
+  margin-left: calc(-1 * clamp(20px, 3vw, 52px));
+}
+
+/* Heading rows read across the spread */
+.row-heading .cell {
+  padding-top: 30px;
+  padding-bottom: 9px;
+  font-family: var(--serif-zh);
+  color: var(--navy-800);
+}
+.row-heading .cell-en { font-family: var(--serif-en); }
+.row-heading h2 { font-size: 1.12em; margin: 0; }
+.row-heading h3 { font-size: 1.0em; margin: 0; }
+
+.row-rule .cell { padding: 4px 0; }
+
+.row-table .cell { padding: 8px 0 20px; }
+
+.row-note .cell { padding: 6px 0 12px; font-size: .88em; }
+
+/* deep-link arrival highlight */
+.row.flash { animation: seg-flash 1.4s ease-out; }
+@keyframes seg-flash {
+  0%, 22% { background: var(--gold-100); }
+  100% { background: transparent; }
+}
+
+/* ---------------------------------------------------------------- drawers */
+.drawer[hidden] { display: none !important; }
+
+.drawer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(340px, 86vw);
+  background: var(--paper);
+  border-left: 1px solid var(--line);
+  box-shadow: -8px 0 24px rgba(9, 30, 55, .10);
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+}
+.drawer-head {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px 12px 18px;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper-alt);
+  flex: 0 0 auto;
+}
+.drawer-head h2 {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: .06em;
   text-transform: uppercase;
-  color: var(--ink-400);
+  color: var(--ink-600);
   font-weight: 650;
 }
-.toc ol { list-style: none; margin: 0; padding: 0; counter-reset: toc; }
-.toc li { counter-increment: toc; }
-.toc a {
+.drawer-close {
+  border: 0; background: none; cursor: pointer;
+  font-size: 19px; line-height: 1; color: var(--ink-400);
+  padding: 2px 6px; border-radius: 5px;
+}
+.drawer-close:hover { background: var(--navy-100); color: var(--ink-700); }
+
+.drawer ol { list-style: none; margin: 0; padding: 8px 6px 20px; counter-reset: toc; overflow-y: auto; }
+.drawer li { counter-increment: toc; }
+.drawer ol a {
   display: block;
-  padding: 5px 8px 5px 26px;
-  font-size: 12.5px;
+  padding: 7px 10px 7px 32px;
+  font-size: 13px;
   line-height: 1.45;
   color: var(--ink-700);
-  border-radius: 5px;
+  border-radius: 6px;
   position: relative;
   border-left: 2px solid transparent;
 }
-.toc a::before {
+.drawer ol a::before {
   content: counter(toc);
-  position: absolute; left: 8px;
+  position: absolute; left: 10px;
   font-size: 10.5px;
   color: var(--ink-400);
   font-variant-numeric: tabular-nums;
 }
-.toc a:hover { background: var(--navy-100); text-decoration: none; }
-.toc a.lvl-2 { padding-left: 34px; font-size: 12px; color: var(--ink-600); }
-.toc a.active {
+.drawer ol a:hover { background: var(--navy-100); text-decoration: none; }
+.drawer ol a.lvl-2 { padding-left: 40px; font-size: 12.5px; color: var(--ink-600); }
+.drawer ol a.active {
   background: var(--gold-100);
   border-left-color: var(--gold-500);
   color: var(--navy-800);
   font-weight: 600;
 }
+
+#meta-card { padding: 16px 18px 24px; overflow-y: auto; }
+#meta-card .meta-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 0; }
+
+/* ------------------------------------------------------------ focus mode */
+.reader-body.is-focus .reader-header,
+.reader-body.is-focus .toolbar-left,
+.reader-body.is-focus .reader-nav-footer { display: none; }
+.reader-body.is-focus .reader-toolbar {
+  position: absolute;
+  top: 0; right: 0;
+  background: transparent;
+  border-bottom: 0;
+  box-shadow: none;
+  z-index: 45;
+}
+.reader-body.is-focus .toolbar-inner {
+  justify-content: flex-end;
+  background: transparent;
+  min-height: 0;
+  padding: 10px 16px;
+}
+.reader-body.is-focus .toolbar-right {
+  background: rgba(255, 255, 255, .9);
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 4px;
+  box-shadow: var(--shadow-sm);
+  opacity: .35;
+  transition: opacity .18s;
+}
+.reader-body.is-focus .toolbar-right:hover,
+.reader-body.is-focus .toolbar-right:focus-within { opacity: 1; }
+.reader-body.is-focus .progress {
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 46;
+  background: transparent;
+}
+.reader-body.is-focus .bilingual { padding-top: 56px; }
+
+.focus-exit {
+  position: fixed;
+  left: 16px; bottom: 16px;
+  z-index: 47;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, .94);
+  backdrop-filter: blur(6px);
+  color: var(--ink-600);
+  font-size: 12px;
+  font-family: inherit;
+  padding: 7px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+}
+.focus-exit:hover { background: var(--paper); color: var(--ink-900); }
+
+body.reader-body .reader-nav-footer {
+  flex: 0 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  height: 40px;
+  padding: 0 24px;
+  width: 100%;
+  font-size: 12.5px;
+  background: var(--paper);
+  border-top: 1px solid var(--line);
+  box-sizing: border-box;
+}
+body.reader-body .reader-nav-footer a { padding: 4px 0; font-size: 12.5px; }
 
 .meta-card {
   background: var(--paper);
@@ -514,72 +709,6 @@ a:hover { color: var(--gold-600); text-decoration: underline; }
   word-break: break-word;
 }
 .meta-item dd a { font-size: 12.5px; }
-
-/* ------------------------------------------------------- bilingual rows
- * One scroll container, two columns, one grid row per paired segment.
- * The English half and the Chinese half of a paragraph share a row, so they
- * always begin on the same line no matter how differently the two languages
- * wrap. Alignment is structural, not synchronised scrolling.
- */
-.bilingual-wrap {
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow-sm);
-  overflow: hidden;
-}
-
-.bilingual {
-  height: calc(100vh - 176px);
-  overflow-y: auto;
-  font-size: var(--reading-size);
-  line-height: 1.82;
-}
-.bilingual:focus-visible { outline: 2px solid var(--navy-600); outline-offset: -2px; }
-
-.row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  border-bottom: 1px solid var(--line-soft);
-}
-.row:last-child { border-bottom: 0; }
-.cell { padding: 14px 26px 16px; min-width: 0; }
-.cell + .cell { border-left: 1px solid var(--line-soft); }
-
-.cell-en {
-  font-family: var(--serif-en);
-  color: #1d2733;
-  hyphens: auto;
-}
-.cell-zh {
-  font-family: var(--serif-zh);
-  color: #1f2933;
-  letter-spacing: .01em;
-  text-align: justify;
-}
-
-/* Heading rows span both columns so a section divider reads across the spread */
-.row-heading .cell {
-  padding-top: 20px;
-  padding-bottom: 8px;
-  border-bottom: 1px solid var(--line);
-  background: #fcfdfe;
-}
-.row-heading .cell + .cell { border-left: 1px solid var(--line-soft); }
-
-.row-rule .cell { padding: 6px 26px; }
-.row-rule hr { margin: 12px 0; }
-
-.row-table .cell { padding-top: 8px; padding-bottom: 18px; }
-
-.row-note .cell { padding-top: 6px; padding-bottom: 12px; font-size: .88em; }
-
-/* deep-link arrival highlight */
-.row.flash { animation: seg-flash 1.4s ease-out; }
-@keyframes seg-flash {
-  0%, 22% { background: var(--gold-100); }
-  100% { background: transparent; }
-}
 
 /* ------------------------------------------------------- content typography */
 .bilingual > *:first-child { margin-top: 0; }
@@ -709,7 +838,7 @@ a:hover { color: var(--gold-600); text-decoration: underline; }
   padding: 30px 0;
   font-size: 13px;
 }
-.reader-nav-footer a { padding: 6px 0; }
+body.reader-body .reader-nav-footer a { padding: 4px 0; font-size: 12.5px; }
 
 /* --------------------------------------------------------------- footer */
 .site-footer {
@@ -752,26 +881,38 @@ a:hover { color: var(--gold-600); text-decoration: underline; }
 }
 .prose pre code { background: none; border: 0; padding: 0; }
 
-/* -------------------------------------------------------------- responsive */
+/* -------------------------------------------------------------- responsive
+ * The reader keeps its full-viewport shell at every width; only the column
+ * arrangement and the chrome density change. Letting the shell fall back to
+ * "page scrolls, text height auto" is what used to shrink the reading area.
+ */
 @media (max-width: 1080px) {
-  /* Below the two-column breakpoint the pair still shares a row, but stacked:
-   * English first, then its Chinese translation. */
+  .toolbar-inner { min-height: 50px; padding: 0 16px; gap: 8px; }
+  .toolbar-left { flex: 1 1 auto; }
+  .reader-title { font-size: 14.5px; }
+  .seg-btn { padding: 6px 10px; font-size: 12px; }
+  .icon-btn { padding: 0 8px; }
+  .bilingual { padding: 0 22px; }
+  .cell { padding: 13px 0 15px; }
+  .drawer {
+    width: min(340px, 92vw);
+    box-shadow: -4px 0 20px rgba(9, 30, 55, .16);
+  }
+}
+
+/* Below ~900px each column would drop under ~45 characters, so the pair stacks
+ * instead: English first, its translation directly beneath in the same row. */
+@media (max-width: 900px) {
   .row { grid-template-columns: 1fr; }
-  .cell + .cell {
+  .row-heading .cell + .cell { display: none; }
+  body[data-mode="both"] .cell + .cell {
     border-left: 0;
     border-top: 1px dashed var(--line);
-    padding-top: 10px;
+    padding-left: 0;
+    margin-left: 0;
+    margin-top: 2px;
   }
-  .bilingual { height: auto; max-height: none; overflow: visible; }
-  .toc { display: none; }
-  .toc.is-open-mobile {
-    display: block;
-    position: fixed;
-    inset: 120px 16px auto 16px;
-    max-height: 60vh;
-    z-index: 45;
-    box-shadow: var(--shadow-md);
-  }
+  .reader-nav-footer { display: none; }
 }
 
 @media (max-width: 720px) {
@@ -791,30 +932,27 @@ a:hover { color: var(--gold-600); text-decoration: underline; }
   .jump-box { flex: 1 1 140px; }
   .status-filter { margin-left: 0; }
   .brand-text small { display: none; }
-  .reader-toolbar { top: 0; position: static; }
-  .reader-title { white-space: normal; font-size: 15px; }
-  .cell { padding: 12px 16px; }
-  .bilingual { font-size: 16px; }
-  .toc.is-open-mobile { inset: 16px 16px auto 16px; max-height: 70vh; }
-  .toolbar-right { gap: 8px; }
-}
 
-/* Language filtering: hide one column, let the other take the full width. */
-body[data-mode="en"] .cell-zh { display: none; }
-body[data-mode="en"] .row { grid-template-columns: 1fr; }
-body[data-mode="zh"] .cell-en { display: none; }
-body[data-mode="zh"] .row { grid-template-columns: 1fr; }
+  .reader-body .site-header .header-inner { min-height: 54px; }
+  .brand-text strong { font-size: 13.5px; }
+  .site-nav a { padding: 7px 8px; font-size: 12.5px; }
+  .reader-toolbar .toolbar-inner { flex-wrap: wrap; padding: 6px 12px; gap: 6px; }
+  .toolbar-right { gap: 6px; }
+  .fontsize button, .icon-btn { height: 29px; min-width: 30px; font-size: 12px; }
+  .bilingual { padding: 0 14px; font-size: 16px; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
 
 @media print {
-  .site-header, .reader-toolbar, .toc, .reader-nav-footer, .site-footer,
-  .controls, .search-results, .notice { display: none !important; }
-  .bilingual-wrap { border: 0; box-shadow: none; }
-  .bilingual { height: auto; overflow: visible; font-size: 11pt; }
-  .row { break-inside: avoid; }
+  .site-header, .reader-toolbar, .reader-nav-footer, .drawer, .notice,
+  .controls, .search-results, .focus-exit { display: none !important; }
+  body.reader-body { height: auto; overflow: visible; display: block; }
+  .reader-stage, .bilingual-wrap { height: auto; display: block; }
+  .bilingual { height: auto; overflow: visible; font-size: 11pt; padding: 0; }
+  .row { break-inside: avoid; max-width: none; }
   .cell { padding: 6px 0; }
   body { background: #fff; }
 }

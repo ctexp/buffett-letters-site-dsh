@@ -361,6 +361,8 @@
         renderLetter(letter, focusSeg);
         bindReaderControls();
         wireNeighbours(year);
+        if (localStorage.getItem('bl.focus') === '1') setFocus(true);
+        updateActiveHeading();
       })
       .catch(function (err) {
         var host = $('#bilingual');
@@ -504,9 +506,11 @@
     if (hasTable) {
       items.push('<div class="meta-item"><dt>表格与附录</dt><dd>财务表格保留英文原样，未逐格翻译</dd></div>');
     }
-    if (!items.length) { card.hidden = true; return; }
-    card.innerHTML = '<h2>来源与版本信息</h2><dl class="meta-grid">' + items.join('') + '</dl>';
-    card.hidden = false;
+    if (!items.length) {
+      card.innerHTML = '<p class="muted">这封信没有记录来源信息。</p>';
+      return;
+    }
+    card.innerHTML = '<dl class="meta-grid">' + items.join('') + '</dl>';
   }
 
   function appendFootnotes(letter) {
@@ -537,19 +541,24 @@
       if (btn) btn.hidden = true;
       return;
     }
-    if (toc) toc.hidden = false;
     if (btn) btn.hidden = false;
     list.innerHTML = headings.map(function (h) {
       return '<li><a href="#' + h.id + '" class="lvl-' + h.level + '" data-target="' + h.id + '">' +
         escapeHtml(h.text) + '</a></li>';
     }).join('');
 
-    list.addEventListener('click', function (e) {
-      var a = e.target.closest('a[data-target]');
-      if (!a) return;
-      e.preventDefault();
-      scrollToHeading(a.dataset.target);
-    });
+    if (!list.dataset.bound) {
+      list.dataset.bound = '1';
+      list.addEventListener('click', function (e) {
+        var a = e.target.closest('a[data-target]');
+        if (!a) return;
+        e.preventDefault();
+        scrollToHeading(a.dataset.target);
+        markActiveToc(a);
+        // On a narrow screen the drawer would cover the text it just jumped to.
+        if (window.matchMedia('(max-width: 900px)').matches) setDrawer('toc', false);
+      });
+    }
   }
 
   /* With one scroll container, "keeping the two languages together" is a layout
@@ -629,6 +638,50 @@
     });
   }
 
+  /* --------------------------------------------------------------- drawers
+   * TOC and source metadata are overlays so neither takes reading space.
+   * They stay shut by default and are mutually exclusive.
+   */
+  function setDrawer(name, open) {
+    ['toc', 'meta-drawer'].forEach(function (id) {
+      var drawer = document.getElementById(id);
+      if (!drawer) return;
+      var btn = document.querySelector('[aria-controls="' + id + '"]');
+      if (id === name) {
+        drawer.hidden = !open;
+        if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      } else if (open) {
+        drawer.hidden = true;
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  function toggleDrawer(name) {
+    var drawer = document.getElementById(name);
+    if (!drawer) return;
+    setDrawer(name, drawer.hidden);
+  }
+
+  function closeAllDrawers() {
+    setDrawer('toc', false);
+    setDrawer('meta-drawer', false);
+  }
+
+  function markActiveToc(link) {
+    $$('#toc-list a').forEach(function (a) { a.classList.remove('active'); });
+    if (link) link.classList.add('active');
+  }
+
+  function setFocus(on) {
+    document.body.classList.toggle('is-focus', on);
+    var exit = $('#focus-exit');
+    if (exit) exit.hidden = !on;
+    var btn = $('#focus-toggle');
+    if (btn) btn.setAttribute('aria-expanded', on ? 'true' : 'false');
+    savePref('focus', on ? '1' : '0');
+  }
+
   function bindReaderControls() {
     $$('.seg-btn').forEach(function (btn) {
       btn.addEventListener('click', function () {
@@ -639,22 +692,99 @@
       });
     });
 
-    var size = parseFloat(localStorage.getItem('bl.fontSize') || '17');
-    applyFont(size);
     var up = $('#font-up');
     var down = $('#font-down');
-    if (up) up.addEventListener('click', function () { size = Math.min(24, size + 1); applyFont(size); });
-    if (down) down.addEventListener('click', function () { size = Math.max(13, size - 1); applyFont(size); });
+    if (up) up.addEventListener('click', function () {
+      applyFont(Math.min(26, currentSize() + 1));
+    });
+    if (down) down.addEventListener('click', function () {
+      applyFont(Math.max(13, currentSize() - 1));
+    });
 
     var tocBtn = $('#toc-toggle');
-    if (tocBtn) {
-      tocBtn.addEventListener('click', function () {
-        var toc = $('#toc');
-        if (!toc) return;
-        var open = toc.classList.toggle('is-open-mobile');
-        tocBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        if (window.innerWidth > 1080) toc.hidden = false;
-      });
+    if (tocBtn) tocBtn.addEventListener('click', function () { toggleDrawer('toc'); });
+
+    var metaBtn = $('#meta-toggle');
+    if (metaBtn) metaBtn.addEventListener('click', function () { toggleDrawer('meta-drawer'); });
+
+    $$('.drawer-close').forEach(function (b) {
+      b.addEventListener('click', function () { setDrawer(b.dataset.close, false); });
+    });
+
+    var focusBtn = $('#focus-toggle');
+    if (focusBtn) focusBtn.addEventListener('click', function () {
+      setFocus(!document.body.classList.contains('is-focus'));
+    });
+    var focusExit = $('#focus-exit');
+    if (focusExit) focusExit.addEventListener('click', function () { setFocus(false); });
+
+    // Highlight the section currently in view as the reader scrolls.
+    var scroller = $('#bilingual');
+    if (scroller && !scroller.dataset.spyBound) {
+      scroller.dataset.spyBound = '1';
+      var ticking = false;
+      scroller.addEventListener('scroll', function () {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(function () {
+          ticking = false;
+          updateActiveHeading();
+        });
+      }, { passive: true });
+    }
+
+    document.addEventListener('keydown', onReaderKey);
+  }
+
+  function currentSize() {
+    return parseFloat(localStorage.getItem('bl.fontSize') || '17');
+  }
+
+  function updateActiveHeading() {
+    var scroller = $('#bilingual');
+    if (!scroller) return;
+    var top = scroller.getBoundingClientRect().top + 24;
+    var headings = $$('#bilingual .row-heading');
+    var current = null;
+    for (var i = 0; i < headings.length; i++) {
+      if (headings[i].getBoundingClientRect().top <= top) current = headings[i];
+      else break;
+    }
+    if (!current) return;
+    var link = document.querySelector('#toc-list a[data-target="' + current.id + '"]');
+    if (link && !link.classList.contains('active')) markActiveToc(link);
+  }
+
+  var KEYMAP = {
+    t: function () { toggleDrawer('toc'); },
+    i: function () { toggleDrawer('meta-drawer'); },
+    f: function () { setFocus(!document.body.classList.contains('is-focus')); },
+    e: function () { document.querySelector('[data-mode="en"]').click(); },
+    c: function () { document.querySelector('[data-mode="zh"]').click(); },
+    d: function () { document.querySelector('[data-mode="both"]').click(); },
+    '=': function () { applyFont(Math.min(26, currentSize() + 1)); },
+    '+': function () { applyFont(Math.min(26, currentSize() + 1)); },
+    '-': function () { applyFont(Math.max(13, currentSize() - 1)); }
+  };
+
+  function onReaderKey(e) {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    var tag = (e.target.tagName || '').toLowerCase();
+    if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+
+    if (e.key === 'Escape') {
+      closeAllDrawers();
+      if (document.body.classList.contains('is-focus')) setFocus(false);
+      return;
+    }
+    if (e.key === ' ' || e.key === 'PageDown' || e.key === 'PageUp') {
+      // Let the focused scroller handle its own paging.
+      if (e.target === $('#bilingual')) return;
+    }
+    var fn = KEYMAP[e.key];
+    if (fn) {
+      e.preventDefault();
+      fn();
     }
   }
 
