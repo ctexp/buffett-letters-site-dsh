@@ -1,0 +1,5 @@
+# Optional: only needed to re-import original letters from Berkshire's
+# HTML/PDF archives. The main build (scripts/build_letters.py +
+# scripts/build_site.py) runs on a bare Python 3.
+pymupdf>=1.24
+pypdf>=4.0

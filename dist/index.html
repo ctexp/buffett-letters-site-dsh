@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巴菲特致股东信资料库 · 1965–2024</title>
+<meta name="description" content="沃伦·巴菲特致伯克希尔·哈撒韦股东信本地资料库，收录 1965–2024 年英文原文与中文译文，支持年份索引、年代筛选、全文搜索与中英双栏对照阅读。">
+<link rel="stylesheet" href="./styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230b2545'/><text x='16' y='23' font-size='19' font-family='Georgia,serif' fill='%23c9a227' text-anchor='middle'>B</text></svg>">
+</head>
+<body data-page="home">
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./index.html">
+      <span class="brand-mark">B</span>
+      <span class="brand-text">
+        <strong>巴菲特致股东信</strong>
+        <small>Berkshire Hathaway Letters · 1965–2024</small>
+      </span>
+    </a>
+    <nav class="site-nav">
+      <a href="./index.html" class="active">年份索引</a>
+      <a href="./help.html">使用说明</a>
+      <a href="https://www.berkshirehathaway.com/letters/letters.html" target="_blank" rel="noopener">官方原文 ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <h1>巴菲特致伯克希尔·哈撒韦股东信</h1>
+    <p class="hero-sub">1965–2024 年，共 <strong id="hero-count">60</strong> 封。英文原文取自官方档案，中文译文取自本地对照稿，全部资料存放在本站内，阅读时不依赖第三方网站。</p>
+    <dl class="stats" id="stats"></dl>
+  </section>
+
+  <section class="controls">
+    <div class="control-row">
+      <div class="search-box">
+        <label class="sr-only" for="search">搜索年份、标题、关键词</label>
+        <input id="search" type="search" placeholder="搜索年份、标题，或正文关键词（支持中英文）…" autocomplete="off" spellcheck="false">
+        <span class="search-hint" id="search-hint"></span>
+      </div>
+      <div class="jump-box">
+        <label class="sr-only" for="jump">跳转到年份</label>
+        <select id="jump">
+          <option value="">跳转到年份…</option>
+        </select>
+      </div>
+    </div>
+    <div class="control-row">
+      <div class="decades" id="decades" role="group" aria-label="按年代筛选"></div>
+      <div class="status-filter" id="status-filter" role="group" aria-label="按收录状态筛选">
+        <button type="button" data-status="all" class="chip chip-active">全部</button>
+        <button type="button" data-status="complete" class="chip">已收录</button>
+        <button type="button" data-status="missing-zh" class="chip">缺中文</button>
+        <button type="button" data-status="missing-en" class="chip">缺英文</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="results-head">
+    <h2>年份索引</h2>
+    <span class="result-count" id="result-count"></span>
+  </section>
+
+  <section id="search-results" class="search-results" hidden></section>
+
+  <section id="index" class="year-grid" aria-label="年份索引"></section>
+
+  <p class="empty-state" id="empty" hidden>没有匹配的信件。试试清空搜索词或切换筛选条件。</p>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>本地资料库 · 纯静态站点 · <a href="./help.html">内容来源与版本说明</a></p>
+    <p class="muted">英文原文版权归 Berkshire Hathaway Inc. 所有，中文译文版权归各译者所有。本站仅作出处核验与阅读检索之用。</p>
+  </div>
+</footer>
+
+<script src="./assets/marked.min.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>

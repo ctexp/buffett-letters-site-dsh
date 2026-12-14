@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>阅读 · 巴菲特致股东信资料库</title>
+<meta name="description" content="中英双栏对照阅读巴菲特致伯克希尔股东信。">
+<link rel="stylesheet" href="./styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230b2545'/><text x='16' y='23' font-size='19' font-family='Georgia,serif' fill='%23c9a227' text-anchor='middle'>B</text></svg>">
+</head>
+<body data-page="reader">
+
+<header class="site-header reader-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./index.html">
+      <span class="brand-mark">B</span>
+      <span class="brand-text">
+        <strong>巴菲特致股东信</strong>
+        <small>Berkshire Hathaway Letters</small>
+      </span>
+    </a>
+    <nav class="site-nav">
+      <a href="./index.html">年份索引</a>
+      <a href="#" class="nav-prev" id="nav-prev" title="上一封">← 上一年</a>
+      <a href="#" class="nav-next" id="nav-next" title="下一封">下一年 →</a>
+    </nav>
+  </div>
+</header>
+
+<div class="reader-toolbar">
+  <div class="wrap toolbar-inner">
+    <div class="toolbar-left">
+      <h1 class="reader-title" id="reader-title">加载中…</h1>
+      <span class="reader-year" id="reader-year"></span>
+    </div>
+    <div class="toolbar-right">
+      <div class="seg" role="group" aria-label="阅读模式">
+        <button type="button" data-mode="both" class="seg-btn seg-active">双栏</button>
+        <button type="button" data-mode="en" class="seg-btn">英文</button>
+        <button type="button" data-mode="zh" class="seg-btn">中文</button>
+      </div>
+      <label class="toggle" title="滚动时保持中英段落对齐">
+        <input type="checkbox" id="sync" checked> <span>同步滚动</span>
+      </label>
+      <div class="fontsize" role="group" aria-label="字号">
+        <button type="button" id="font-down" title="减小字号">A−</button>
+        <button type="button" id="font-up" title="增大字号">A+</button>
+      </div>
+      <button type="button" class="icon-btn" id="toc-toggle" aria-expanded="false" title="目录">目录</button>
+    </div>
+  </div>
+  <div class="progress" id="progress"></div>
+</div>
+
+<div class="wrap reader-shell">
+  <aside class="toc" id="toc" hidden>
+    <h2>本信目录</h2>
+    <ol id="toc-list"></ol>
+  </aside>
+
+  <div class="reader-main">
+    <div class="meta-card" id="meta-card" hidden></div>
+
+    <div class="panes" id="panes">
+      <article class="pane pane-en" data-lang="en" aria-label="英文原文">
+        <div class="pane-label">English</div>
+        <div class="pane-body" id="pane-en"></div>
+      </article>
+      <article class="pane pane-zh" data-lang="zh" aria-label="中文译文">
+        <div class="pane-label">中文译文</div>
+        <div class="pane-body" id="pane-zh"></div>
+      </article>
+    </div>
+
+    <p class="notice" id="notice" hidden></p>
+  </div>
+</div>
+
+<div class="reader-nav-footer wrap">
+  <a href="#" id="foot-prev">← 上一年</a>
+  <a href="./index.html">返回年份索引</a>
+  <a href="#" id="foot-next">下一年 →</a>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>本地资料库 · 纯静态站点 · <a href="./help.html">内容来源与版本说明</a></p>
+  </div>
+</footer>
+
+<script src="./assets/marked.min.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
