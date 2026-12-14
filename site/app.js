@@ -445,10 +445,6 @@
     bilingual.innerHTML = rows.join('\n');
     bilingual.scrollTop = 0;
 
-    // Keep the language labels stuck to the top of the scroll container.
-    var labels = $('#column-labels');
-    if (labels) labels.dataset.mode = document.body.dataset.mode;
-
     var hasTable = letter.segments.some(function (s) { return s.kind === 'table'; });
     if (!hasZh) {
       showNotice('这封信目前只有英文原文，中文译文待导入。');
@@ -568,8 +564,10 @@
     pad = pad == null ? 12 : pad;
     var box = scroller.getBoundingClientRect();
     var nodeBox = node.getBoundingClientRect();
-    var top = scroller.scrollTop + (nodeBox.top - box.top) - pad;
-    scroller.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+    // Set scrollTop directly: overlapping smooth scrolls (repeated TOC clicks,
+    // or a jump requested while another is still animating) get cancelled by
+    // each other and the view never arrives.
+    scroller.scrollTop = Math.max(0, scroller.scrollTop + (nodeBox.top - box.top) - pad);
   }
 
   function setupProgress() {
