@@ -766,6 +766,17 @@
       }, { passive: true });
     }
 
+    // Clicking the reading area dismisses whichever drawer is open.
+    var stage = document.querySelector('.reader-stage');
+    if (stage && !stage.dataset.dismissBound) {
+      stage.dataset.dismissBound = '1';
+      stage.addEventListener('click', function (e) {
+        if (e.target.closest('.drawer')) return;
+        if (e.target.closest('#toc-toggle, #meta-toggle')) return;
+        closeAllDrawers();
+      });
+    }
+
     document.addEventListener('keydown', onReaderKey);
   }
 
